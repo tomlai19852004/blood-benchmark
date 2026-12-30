@@ -1,0 +1,15 @@
+# sorted-output parity checks, LC_ALL=C, 2026-12-30 19:16:03 HKT
+bgrep  2957d1a7c62ff6a7e4a1c5b8098c8fc69b3a83fb17a3a978da087cfd83257947  -
+rg14   2957d1a7c62ff6a7e4a1c5b8098c8fc69b3a83fb17a3a978da087cfd83257947  -
+bgrep  2957d1a7c62ff6a7e4a1c5b8098c8fc69b3a83fb17a3a978da087cfd83257947  -
+rg14   2957d1a7c62ff6a7e4a1c5b8098c8fc69b3a83fb17a3a978da087cfd83257947  -
+bgrep  2957d1a7c62ff6a7e4a1c5b8098c8fc69b3a83fb17a3a978da087cfd83257947  -
+rg14   2957d1a7c62ff6a7e4a1c5b8098c8fc69b3a83fb17a3a978da087cfd83257947  -
+folder sorted outputs identical
+271 raw/folder_bgrep.sorted.txt
+sum of counts 0
+bgrep words 7313aafdfcfc3d76fe276c0264ed6d42c4f5d5b5e7a612f13c13e1d9a581ab4b  -
+--: line 5: vendor/rg14/usr/bin/rg: No such file or directory
+rg14  words e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -
+7313aafdfcfc3d76fe276c0264ed6d42c4f5d5b5e7a612f13c13e1d9a581ab4b  -
+7313aafdfcfc3d76fe276c0264ed6d42c4f5d5b5e7a612f13c13e1d9a581ab4b  -

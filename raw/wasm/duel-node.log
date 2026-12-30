@@ -1,0 +1,48 @@
+# Blood vs Rust — wasm32-unknown-unknown (node (v8))
+
+- runtime: node (v8) v24.24.0
+- platform: linux/x64
+- gzip: gzip 1.13 (`-9 -n`)
+- fixtures: pinned SHA-256 in `bench/wasm/fixtures/SHA256SUMS`
+- samples: 5 warmups + 21 ABBA samples, >= 25 ms each
+
+| workload | impl | input MiB | iters | min ms | med ms | p25..p75 ms | MB/s (med) | MB/s (min) | 10x ratio | checksum |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|---|
+| csv_parse | blood | 0.84 | 80 | 49.302 | 49.433 | 49.340..49.790 | 1426 | 1430 | 8.62 | 13248063396657084256 |
+| csv_parse | rust | 0.84 | 80 | 80.947 | 81.369 | 81.206..81.646 | 866 | 871 | 9.89 | 13248063396657084256 |
+| csv_count | blood | 0.84 | 129 | 46.937 | 47.345 | 47.181..47.959 | 2401 | 2422 | 10.04 | 17577162451458092539 |
+| csv_count | rust | 0.84 | 129 | 119.358 | 120.239 | 119.696..122.451 | 945 | 952 | 10.11 | 17577162451458092539 |
+| regex_teddy | blood | 4.45 | 25 | 49.672 | 49.929 | 49.824..50.444 | 2338 | 2350 | 9.78 | 16875476589529824599 |
+| regex_teddy | rust | 4.45 | 25 | 299.042 | 300.460 | 299.665..304.437 | 389 | 390 | 10.12 | 16875476589529824599 |
+| json_ndjson | blood | 5.86 | 3 | 63.594 | 64.040 | 63.741..65.176 | 288 | 290 | 10.06 | 1914450096090144537 |
+| json_ndjson | rust | 5.86 | 3 | 51.634 | 51.851 | 51.717..52.448 | 355 | 357 | 10.07 | 1914450096090144537 |
+| blake3_4mb | blood | 4.00 | 18 | 48.610 | 49.535 | 48.825..49.854 | 1524 | 1553 | 9.74 | 10519852384278614064 |
+| blake3_4mb | rust | 4.00 | 18 | 49.006 | 49.430 | 49.178..50.199 | 1527 | 1541 | 10.14 | 10519852384278614064 |
+| sha256_4mb | blood | 4.00 | 4 | 57.456 | 57.768 | 57.701..57.997 | 290 | 292 | 10.20 | 4850105615561900680 |
+| sha256_4mb | rust | 4.00 | 4 | 54.596 | 54.946 | 54.728..55.206 | 305 | 307 | 10.16 | 4850105615561900680 |
+
+## speed ratio (median, blood vs rust)
+
+| workload | blood ms | rust ms | rust / blood |
+|---|---:|---:|---:|
+| csv_parse | 49.433 | 81.369 | 1.65x |
+| csv_count | 47.345 | 120.239 | 2.54x |
+| json_ndjson | 64.040 | 51.851 | 0.81x |
+| blake3_4mb | 49.535 | 49.430 | 1.00x |
+| sha256_4mb | 57.768 | 54.946 | 0.95x |
+
+## asymmetric rows (known different algorithms; excluded from win counts)
+
+- regex_teddy: Blood v128 Teddy prefilter vs Rust scalar aho-corasick: ecosystem row, not algorithm parity
+
+| workload | blood ms | rust ms | rust / blood |
+|---|---:|---:|---:|
+| regex_teddy | 49.929 | 300.460 | 6.02x |
+
+## size ledger (exact bytes that executed; zero wasm-opt on either side)
+
+| module | impl | raw B | gzip -9 -n B | allocator ABI |
+|---|---|---:|---:|---|
+| out/blood_default.wasm | blood | 194986 | 66924 | blood_alloc(len, 16) |
+| out/rust_default.wasm | rust | 256518 | 95483 | bench_alloc(len) |
+

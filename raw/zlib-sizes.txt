@@ -1,0 +1,16 @@
+# compressed sizes per level, and libdeflate round-trip check of Blood output (b*.zz) and libdeflate output (in*.zz)
+level 1 blood: mode=zc lvl=1 in=211938580 out=73420052
+level 1 libdeflate: mode=zc lvl=1 in=211938580 out=73503064
+level 1 blood dump bytes: 73420052  libdeflate dump bytes: 73503064
+level 1 blood output round-trip via libdeflate: verify(zz) fails=0/12
+level 1 python zlib decompress mismatches: 0/24
+level 6 blood: mode=zc lvl=6 in=211938580 out=66789619
+level 6 libdeflate: mode=zc lvl=6 in=211938580 out=67510056
+level 6 blood dump bytes: 66789619  libdeflate dump bytes: 67510056
+level 6 blood output round-trip via libdeflate: verify(zz) fails=0/12
+level 6 python zlib decompress mismatches: 0/24
+level 9 blood: mode=zc lvl=9 in=211938580 out=65153365
+level 9 libdeflate: mode=zc lvl=9 in=211938580 out=66715157
+level 9 blood dump bytes: 65153365  libdeflate dump bytes: 66715157
+level 9 blood output round-trip via libdeflate: verify(zz) fails=0/12
+level 9 python zlib decompress mismatches: 0/24

@@ -1,0 +1,22 @@
+tab,row,blood_candidate,rival_candidate,divisor,website_claim_x,website_blood_ms,website_rival_ms,blood_ms,rival_ms,speedup_x,blood_min_ms,rival_min_ms,verdict,load_before,load_after
+grep,"50 MB log, regex",blood,ripgrep-14.1.0,1,2.37,36.3,86.2,19.83,52.604,2.653,19.532,52.413,holds,0.25927734375,0.25927734375
+grep,"source code, words",blood,ripgrep-14.1.0,1,2.09,34.8,72.7,21.269,32.344,1.521,20.906,32.01,smaller,0.25927734375,0.25927734375
+grep,"whole folder, count",blood,ripgrep-14.1.0,1,1.49,14.1,21.0,10.199,15.796,1.549,9.91,13.666,holds,0.25927734375,0.25927734375
+tools,"filter JSON, jq",blood,jq-1.7,1,15.0,27.0,415.2,24.233,367.126,15.15,21.802,355.692,holds,0.25927734375,0.423828125
+tools,"filter JSON, jaq",blood,jaq-3.2.0,1,18.0,27.0,497.9,24.233,310.145,12.798,21.802,303.77,smaller,0.25927734375,0.423828125
+tools,"sum a column, gawk",blood,gawk,1,4.45,30.4,135.3,7.85,150.83,19.215,7.657,150.4,holds,0.423828125,0.47021484375
+tools,"sum a column, mawk",blood,mawk,1,3.08,30.4,93.7,7.85,70.617,8.996,7.657,70.449,holds,0.423828125,0.47021484375
+JSON,gsoc,blood-pull-thin,simdjson-od-reuse,20,1.42,0.88,1.26,4.122,4.44,1.077,4.105,4.404,smaller,0.47021484375,0.5126953125
+JSON,canada,blood-pull-rel,simdjson-od-reuse,20,1.2,3.31,3.96,2.112,2.927,1.386,2.088,2.835,holds,0.5126953125,0.5517578125
+JSON,citm_catalog,blood-pull-rel,simdjson-od-reuse,30,1.21,0.98,1.19,0.867,0.783,0.904,0.848,0.774,fails,0.5517578125,0.5517578125
+zlib,"level 1, +4.3%",blood,libdeflate,1,1.76,685.2,1210.0,769.062,1214.681,1.579,748.758,1198.46,smaller,0.5517578125,0.751953125
+zlib,"level 6, -1.1%",blood,libdeflate,1,1.38,1830.0,2520.0,1764.447,2418.54,1.371,1758.581,2409.618,smaller,0.751953125,1.08740234375
+zlib,"level 9, -2.3%",blood,libdeflate,1,1.35,3990.0,5380.0,3611.516,4982.358,1.38,3594.894,4976.219,holds,1.08740234375,1.068359375
+zlib,decompress,blood,libdeflate,3,1.27,315.3,401.4,327.06,396.772,1.213,321.295,390.886,smaller,1.068359375,1.033203125
+floats,map coordinates,blood-thin,fast_float-memchr,20,1.4,1.46,2.04,1.523,1.845,1.212,1.514,1.836,smaller,1.033203125,1.11083984375
+floats,long decimals,blood-thin,fast_float-memchr,5,1.59,37.8,60.2,23.518,48.177,2.049,23.263,47.795,holds,1.11083984375,1.09326171875
+images,"JPEG, libjpeg-turbo",blood,libjpeg-turbo,10,1.23,25.8,31.6,29.917,29.112,0.973,29.543,28.81,fails,1.09326171875,1.078125
+images,"lossless WebP, libwebp",blood,libwebp,10,1.34,18.4,24.6,12.316,17.278,1.403,12.157,16.889,holds,1.078125,1.07177734375
+size,built for speed,blood wasm,rust wasm,1,1.36,70,96,66924,95483,1.427,,,holds,,
+size,built for size,blood wasm,rust wasm,1,1.33,56,75,48253,74732,1.549,,,holds,,
+size,then wasm-opt,blood wasm,rust wasm,1,1.37,52,71,45298,71967,1.589,,,holds,,

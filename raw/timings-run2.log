@@ -1,0 +1,16 @@
+grep_50mb_log_regex: blood=19.830ms  ripgrep-14.1.0=52.604ms  load 0.26->0.26
+grep_source_code_words: blood=21.269ms  ripgrep-14.1.0=32.344ms  load 0.26->0.26
+grep_whole_folder_count: blood=10.199ms  ripgrep-14.1.0=15.796ms  load 0.26->0.26
+tools_filter_json: blood=24.233ms  jq-1.7=367.126ms  jaq-3.2.0=310.145ms  load 0.26->0.42
+tools_sum_column: blood=7.850ms  gawk=150.830ms  mawk=70.617ms  load 0.42->0.47
+json_gsoc: blood-pull-rel=84.308ms  blood-pull-thin=82.434ms  simdjson-od-reuse=88.806ms  simdjson-od=90.016ms  load 0.47->0.51
+json_canada: blood-pull-rel=42.248ms  blood-pull-thin=38.591ms  simdjson-od-reuse=58.543ms  simdjson-od=59.105ms  load 0.51->0.55
+json_citm_catalog: blood-pull-rel=25.996ms  blood-pull-thin=25.528ms  simdjson-od-reuse=23.499ms  simdjson-od=23.855ms  load 0.55->0.55
+zlib_level_1: blood=769.062ms  libdeflate=1214.681ms  load 0.55->0.75
+zlib_level_6: blood=1764.447ms  libdeflate=2418.540ms  load 0.75->1.09
+zlib_level_9: blood=3611.516ms  libdeflate=4982.358ms  load 1.09->1.07
+zlib_decompress: blood=981.179ms  libdeflate=1190.316ms  load 1.07->1.03
+floats_map_coordinates: blood-rel=29.326ms  blood-thin=30.459ms  fast_float-memchr=36.907ms  fast_float-stream=36.724ms  load 1.03->1.11
+floats_long_decimals: blood-rel=121.566ms  blood-thin=117.589ms  fast_float-memchr=240.884ms  fast_float-stream=228.450ms  load 1.11->1.09
+images_jpeg_4k: blood=299.167ms  libjpeg-turbo=291.115ms  load 1.09->1.08
+images_lossless_webp: blood=123.161ms  libwebp=172.778ms  load 1.08->1.07

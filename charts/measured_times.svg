@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="702" font-family="sans-serif" font-size="12">
+<rect width="980" height="702" fill="white"/>
+<text x="250" y="30" font-size="17" font-weight="bold">Measured median time per website unit: Blood vs rival</text>
+<text x="242" y="78" text-anchor="end">grep: 50 MB log, regex</text>
+<rect x="250" y="62" width="199.79279142270548" height="12" fill="#c0392b"/>
+<text x="453.7927914227055" y="72">Blood 19.83 ms</text>
+<rect x="250" y="76" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="86">ripgrep-14.1.0 52.604 ms</text>
+<text x="242" y="112" text-anchor="end">grep: source code, words</text>
+<rect x="250" y="96" width="348.5212094978976" height="12" fill="#c0392b"/>
+<text x="602.5212094978976" y="106">Blood 21.269 ms</text>
+<rect x="250" y="110" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="120">ripgrep-14.1.0 32.344 ms</text>
+<text x="242" y="146" text-anchor="end">grep: whole folder, count</text>
+<rect x="250" y="130" width="342.2049886047101" height="12" fill="#c0392b"/>
+<text x="596.20498860471" y="140">Blood 10.199 ms</text>
+<rect x="250" y="144" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="154">ripgrep-14.1.0 15.796 ms</text>
+<text x="242" y="180" text-anchor="end">tools: filter JSON, jq</text>
+<rect x="250" y="164" width="34.98387474600002" height="12" fill="#c0392b"/>
+<text x="288.983874746" y="174">Blood 24.233 ms</text>
+<rect x="250" y="178" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="188">jq-1.7 367.126 ms</text>
+<text x="242" y="214" text-anchor="end">tools: filter JSON, jaq</text>
+<rect x="250" y="198" width="41.411243128214224" height="12" fill="#c0392b"/>
+<text x="295.4112431282142" y="208">Blood 24.233 ms</text>
+<rect x="250" y="212" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="222">jaq-3.2.0 310.145 ms</text>
+<text x="242" y="248" text-anchor="end">tools: sum a column, gawk</text>
+<rect x="250" y="232" width="27.58403500629848" height="12" fill="#c0392b"/>
+<text x="281.58403500629845" y="242">Blood 7.85 ms</text>
+<rect x="250" y="246" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="256">gawk 150.83 ms</text>
+<text x="242" y="282" text-anchor="end">tools: sum a column, mawk</text>
+<rect x="250" y="266" width="58.91640823031281" height="12" fill="#c0392b"/>
+<text x="312.9164082303128" y="276">Blood 7.85 ms</text>
+<rect x="250" y="280" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="290">mawk 70.617 ms</text>
+<text x="242" y="316" text-anchor="end">JSON: gsoc</text>
+<rect x="250" y="300" width="492.04054054054046" height="12" fill="#c0392b"/>
+<text x="746.0405405405404" y="310">Blood 4.122 ms</text>
+<rect x="250" y="314" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="324">simdjson-od-reuse 4.44 ms</text>
+<text x="242" y="350" text-anchor="end">JSON: canada</text>
+<rect x="250" y="334" width="382.42569183464303" height="12" fill="#c0392b"/>
+<text x="636.425691834643" y="344">Blood 2.112 ms</text>
+<rect x="250" y="348" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="358">simdjson-od-reuse 2.927 ms</text>
+<text x="242" y="384" text-anchor="end">JSON: citm_catalog</text>
+<rect x="250" y="368" width="530.0" height="12" fill="#c0392b"/>
+<text x="784.0" y="378">Blood 0.867 ms</text>
+<rect x="250" y="382" width="478.6505190311419" height="12" fill="#3b6fb6"/>
+<text x="732.6505190311419" y="392">simdjson-od-reuse 0.783 ms</text>
+<text x="242" y="418" text-anchor="end">zlib: level 1, +4.3%</text>
+<rect x="250" y="402" width="335.5637076730434" height="12" fill="#c0392b"/>
+<text x="589.5637076730434" y="412">Blood 769.062 ms</text>
+<rect x="250" y="416" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="426">libdeflate 1214.681 ms</text>
+<text x="242" y="452" text-anchor="end">zlib: level 6, -1.1%</text>
+<rect x="250" y="436" width="386.6617504775608" height="12" fill="#c0392b"/>
+<text x="640.6617504775609" y="446">Blood 1764.447 ms</text>
+<rect x="250" y="450" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="460">libdeflate 2418.54 ms</text>
+<text x="242" y="486" text-anchor="end">zlib: level 9, -2.3%</text>
+<rect x="250" y="470" width="384.17622338659726" height="12" fill="#c0392b"/>
+<text x="638.1762233865973" y="480">Blood 3611.516 ms</text>
+<rect x="250" y="484" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="494">libdeflate 4982.358 ms</text>
+<text x="242" y="520" text-anchor="end">zlib: decompress</text>
+<rect x="250" y="504" width="436.88012258929564" height="12" fill="#c0392b"/>
+<text x="690.8801225892956" y="514">Blood 327.06 ms</text>
+<rect x="250" y="518" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="528">libdeflate 396.772 ms</text>
+<text x="242" y="554" text-anchor="end">floats: map coordinates</text>
+<rect x="250" y="538" width="437.50135501355015" height="12" fill="#c0392b"/>
+<text x="691.5013550135502" y="548">Blood 1.523 ms</text>
+<rect x="250" y="552" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="562">fast_float-memchr 1.845 ms</text>
+<text x="242" y="588" text-anchor="end">floats: long decimals</text>
+<rect x="250" y="572" width="258.7238723872387" height="12" fill="#c0392b"/>
+<text x="512.7238723872388" y="582">Blood 23.518 ms</text>
+<rect x="250" y="586" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="596">fast_float-memchr 48.177 ms</text>
+<text x="242" y="622" text-anchor="end">images: JPEG, libjpeg-turbo</text>
+<rect x="250" y="606" width="530.0" height="12" fill="#c0392b"/>
+<text x="784.0" y="616">Blood 29.917 ms</text>
+<rect x="250" y="620" width="515.7388775612527" height="12" fill="#3b6fb6"/>
+<text x="769.7388775612527" y="630">libjpeg-turbo 29.112 ms</text>
+<text x="242" y="656" text-anchor="end">images: lossless WebP, libwebp</text>
+<rect x="250" y="640" width="377.7914110429448" height="12" fill="#c0392b"/>
+<text x="631.7914110429448" y="650">Blood 12.316 ms</text>
+<rect x="250" y="654" width="530.0" height="12" fill="#3b6fb6"/>
+<text x="784.0" y="664">libwebp 17.278 ms</text>
+</svg>

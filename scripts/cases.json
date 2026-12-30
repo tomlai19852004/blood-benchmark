@@ -1,0 +1,703 @@
+[
+ {
+  "id": "grep_50mb_log_regex",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/bgrep",
+     "-j1",
+     "svc-(0[0-9]|1[0-5]).*ms=[89][0-9]{2}",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/log50m.txt"
+    ]
+   },
+   {
+    "name": "ripgrep-14.1.0",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/vendor/rg14/usr/bin/rg",
+     "-j1",
+     "svc-(0[0-9]|1[0-5]).*ms=[89][0-9]{2}",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/log50m.txt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grep_source_code_words",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/bgrep",
+     "-j1",
+     "-n",
+     "pub fn",
+     "compiler-v0.0.19"
+    ]
+   },
+   {
+    "name": "ripgrep-14.1.0",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/vendor/rg14/usr/bin/rg",
+     "-j1",
+     "-n",
+     "pub fn",
+     "compiler-v0.0.19"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grep_whole_folder_count",
+  "pin": null,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/bgrep",
+     "-c",
+     "NEEDLE_A",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/tree"
+    ]
+   },
+   {
+    "name": "ripgrep-14.1.0",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/vendor/rg14/usr/bin/rg",
+     "-c",
+     "NEEDLE_A",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/tree"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tools_filter_json",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/bjq",
+     "-r",
+     ".[] | select(.status >= 500) | .id",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/array15m.json"
+    ]
+   },
+   {
+    "name": "jq-1.7",
+    "argv": [
+     "jq",
+     "-r",
+     ".[] | select(.status >= 500) | .id",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/array15m.json"
+    ]
+   },
+   {
+    "name": "jaq-3.2.0",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/vendor/jaq",
+     "-r",
+     ".[] | select(.status >= 500) | .id",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/array15m.json"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tools_sum_column",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/bawk",
+     "-F",
+     "\\t",
+     "{s+=$3} END{printf \"%.0f\\n\", s}",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/rows500k.tsv"
+    ]
+   },
+   {
+    "name": "gawk",
+    "argv": [
+     "gawk",
+     "-F",
+     "\\t",
+     "{s+=$3} END{printf \"%.0f\\n\", s}",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/rows500k.tsv"
+    ]
+   },
+   {
+    "name": "mawk",
+    "argv": [
+     "mawk",
+     "-F",
+     "\\t",
+     "{s+=$3} END{printf \"%.0f\\n\", s}",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/corpus/rows500k.tsv"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "json_gsoc",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood-pull-rel",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/blood-json-rel",
+     "pull",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/gsoc-2018.json",
+     "20"
+    ]
+   },
+   {
+    "name": "blood-pull-thin",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/blood-json-thin",
+     "pull",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/gsoc-2018.json",
+     "20"
+    ]
+   },
+   {
+    "name": "simdjson-od-reuse",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/simdjson-bench",
+     "ondemand-reuse",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/gsoc-2018.json",
+     "20"
+    ]
+   },
+   {
+    "name": "simdjson-od",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/simdjson-bench",
+     "ondemand",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/gsoc-2018.json",
+     "20"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "json_canada",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood-pull-rel",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/blood-json-rel",
+     "pull",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/canada.json",
+     "20"
+    ]
+   },
+   {
+    "name": "blood-pull-thin",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/blood-json-thin",
+     "pull",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/canada.json",
+     "20"
+    ]
+   },
+   {
+    "name": "simdjson-od-reuse",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/simdjson-bench",
+     "ondemand-reuse",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/canada.json",
+     "20"
+    ]
+   },
+   {
+    "name": "simdjson-od",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/simdjson-bench",
+     "ondemand",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/canada.json",
+     "20"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "json_citm_catalog",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood-pull-rel",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/blood-json-rel",
+     "pull",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/citm_catalog.json",
+     "30"
+    ]
+   },
+   {
+    "name": "blood-pull-thin",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/blood-json-thin",
+     "pull",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/citm_catalog.json",
+     "30"
+    ]
+   },
+   {
+    "name": "simdjson-od-reuse",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/simdjson-bench",
+     "ondemand-reuse",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/citm_catalog.json",
+     "30"
+    ]
+   },
+   {
+    "name": "simdjson-od",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/simdjson-bench",
+     "ondemand",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/json/citm_catalog.json",
+     "30"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zlib_level_1",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/zlib-blood",
+     "zc",
+     "1",
+     "1",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/dickens",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mozilla",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mr",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/nci",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/ooffice",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/osdb",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/reymont",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/samba",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/sao",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/webster",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/x-ray",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/xml"
+    ]
+   },
+   {
+    "name": "libdeflate",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/zlib-libdeflate",
+     "zc",
+     "1",
+     "1",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/dickens",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mozilla",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mr",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/nci",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/ooffice",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/osdb",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/reymont",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/samba",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/sao",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/webster",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/x-ray",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/xml"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zlib_level_6",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/zlib-blood",
+     "zc",
+     "1",
+     "6",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/dickens",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mozilla",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mr",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/nci",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/ooffice",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/osdb",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/reymont",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/samba",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/sao",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/webster",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/x-ray",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/xml"
+    ]
+   },
+   {
+    "name": "libdeflate",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/zlib-libdeflate",
+     "zc",
+     "1",
+     "6",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/dickens",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mozilla",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mr",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/nci",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/ooffice",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/osdb",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/reymont",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/samba",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/sao",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/webster",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/x-ray",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/xml"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zlib_level_9",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/zlib-blood",
+     "zc",
+     "1",
+     "9",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/dickens",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mozilla",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mr",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/nci",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/ooffice",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/osdb",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/reymont",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/samba",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/sao",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/webster",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/x-ray",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/xml"
+    ]
+   },
+   {
+    "name": "libdeflate",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/zlib-libdeflate",
+     "zc",
+     "1",
+     "9",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/dickens",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mozilla",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mr",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/nci",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/ooffice",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/osdb",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/reymont",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/samba",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/sao",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/webster",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/x-ray",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/xml"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zlib_decompress",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/zlib-blood",
+     "zd",
+     "3",
+     "6",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/zdump",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/dickens",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mozilla",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mr",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/nci",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/ooffice",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/osdb",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/reymont",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/samba",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/sao",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/webster",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/x-ray",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/xml"
+    ]
+   },
+   {
+    "name": "libdeflate",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/zlib-libdeflate",
+     "zd",
+     "3",
+     "6",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/zdump",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/dickens",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mozilla",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/mr",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/nci",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/ooffice",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/osdb",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/reymont",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/samba",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/sao",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/webster",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/x-ray",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/silesia/xml"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "floats_map_coordinates",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood-rel",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/float_blood_rel",
+     "--iters",
+     "20",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/float/canada.txt"
+    ]
+   },
+   {
+    "name": "blood-thin",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/float_blood_thin",
+     "--iters",
+     "20",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/float/canada.txt"
+    ]
+   },
+   {
+    "name": "fast_float-memchr",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/float_fast_float",
+     "--iters",
+     "20",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/float/canada.txt"
+    ]
+   },
+   {
+    "name": "fast_float-stream",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/float_fast_float_stream",
+     "--iters",
+     "20",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/float/canada.txt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "floats_long_decimals",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood-rel",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/float_blood_rel",
+     "--iters",
+     "5",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/float/floats_hard.txt"
+    ]
+   },
+   {
+    "name": "blood-thin",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/float_blood_thin",
+     "--iters",
+     "5",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/float/floats_hard.txt"
+    ]
+   },
+   {
+    "name": "fast_float-memchr",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/float_fast_float",
+     "--iters",
+     "5",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/float/floats_hard.txt"
+    ]
+   },
+   {
+    "name": "fast_float-stream",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/float_fast_float_stream",
+     "--iters",
+     "5",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/float/floats_hard.txt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "images_jpeg_4k",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/img-blood",
+     "dec_lossy",
+     "10",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/image/photo_4k_420_q85.jpg"
+    ]
+   },
+   {
+    "name": "libjpeg-turbo",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/img-c",
+     "dec_lossy",
+     "10",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/image/photo_4k_420_q85.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "images_lossless_webp",
+  "pin": 2,
+  "cwd": "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo",
+  "env": {
+   "LC_ALL": "C",
+   "RIPGREP_CONFIG_PATH": "",
+   "BGREP_NO_CACHE": "1"
+  },
+  "candidates": [
+   {
+    "name": "blood",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/img-blood",
+     "dec",
+     "10",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/image/ui_4k_vp8l.webp"
+    ]
+   },
+   {
+    "name": "libwebp",
+    "argv": [
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/bin/img-c",
+     "dec",
+     "10",
+     "-",
+     "/workspace/ai-content-loop/experiments/2026-12-30-blood-benchmark-repo/data/image/ui_4k_vp8l.webp"
+    ]
+   }
+  ]
+ }
+]

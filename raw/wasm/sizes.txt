@@ -1,0 +1,6 @@
+WebAssembly size, six workloads in one module. gzip -9 -n, gzip 1.13. Blood 0.0.28, Rust 1.100.1.
+build                      Blood raw   Rust raw   Blood gzip   Rust gzip   Rust/Blood gzip
+for speed (default)          194986     256518       66924       95483       1.427
+for size (--opt z / opt-level=z) 120901 202411       48253       74732       1.549
+for size, then wasm-opt -Oz (Binaryen 120) 109245 178814 45298 71967 1.589
+Both default and size modules passed the run.mjs gates, including equal payload checksums for all six workloads (see duel-node.log and duel-node-optsize.log).

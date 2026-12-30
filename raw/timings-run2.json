@@ -1,0 +1,2107 @@
+{
+ "runs": 15,
+ "warmup": 3,
+ "cases": [
+  {
+   "id": "grep_50mb_log_regex",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.25927734375,
+   "load_1m_after": 0.25927734375,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/bgrep",
+      "-j1",
+      "svc-(0[0-9]|1[0-5]).*ms=[89][0-9]{2}",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/log50m.txt"
+     ],
+     "median_ms": 19.830132,
+     "min_ms": 19.531662,
+     "p25_ms": 19.703993,
+     "p75_ms": 20.054902,
+     "samples_ms": [
+      20.054902,
+      19.929325,
+      19.866593,
+      19.531662,
+      19.938365,
+      19.779096,
+      20.31211,
+      19.66655,
+      19.825767,
+      19.673878,
+      19.703993,
+      20.074022,
+      19.830132,
+      20.101938,
+      19.775034
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "ddf22ccd0ed11ebbf06c36470c816a7ebd2d9a10dd953b90d7ec583e90e2e0d5",
+       "bytes": 2835982
+      }
+     ]
+    },
+    {
+     "name": "ripgrep-14.1.0",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/vendor/rg14/usr/bin/rg",
+      "-j1",
+      "svc-(0[0-9]|1[0-5]).*ms=[89][0-9]{2}",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/log50m.txt"
+     ],
+     "median_ms": 52.604263,
+     "min_ms": 52.413277,
+     "p25_ms": 52.47858,
+     "p75_ms": 52.839685,
+     "samples_ms": [
+      52.604263,
+      52.448159,
+      52.422161,
+      52.413277,
+      52.547931,
+      52.69069,
+      52.47858,
+      52.984506,
+      52.882148,
+      52.816854,
+      52.646079,
+      52.593505,
+      52.839685,
+      52.95457,
+      52.549383
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "ddf22ccd0ed11ebbf06c36470c816a7ebd2d9a10dd953b90d7ec583e90e2e0d5",
+       "bytes": 2835982
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grep_source_code_words",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.25927734375,
+   "load_1m_after": 0.25927734375,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/bgrep",
+      "-j1",
+      "-n",
+      "pub fn",
+      "compiler-v0.0.19"
+     ],
+     "median_ms": 21.268903,
+     "min_ms": 20.90611,
+     "p25_ms": 21.13121,
+     "p75_ms": 21.461283,
+     "samples_ms": [
+      21.268903,
+      21.220181,
+      21.13121,
+      21.159575,
+      21.593676,
+      20.90611,
+      21.371289,
+      21.043381,
+      24.95441,
+      21.049364,
+      21.461283,
+      21.307157,
+      21.292103,
+      21.247944,
+      21.819285
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "11aba924109be2b1782f22301344b65c1f1e09e273ad529e1e871ca00b4f548d",
+       "bytes": 1661386
+      }
+     ]
+    },
+    {
+     "name": "ripgrep-14.1.0",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/vendor/rg14/usr/bin/rg",
+      "-j1",
+      "-n",
+      "pub fn",
+      "compiler-v0.0.19"
+     ],
+     "median_ms": 32.343968,
+     "min_ms": 32.010026,
+     "p25_ms": 32.084979,
+     "p75_ms": 32.745087,
+     "samples_ms": [
+      32.084979,
+      32.013154,
+      32.819246,
+      32.170014,
+      33.349594,
+      32.314301,
+      32.745087,
+      32.010026,
+      33.057281,
+      32.362099,
+      32.69212,
+      32.523417,
+      32.045801,
+      32.220483,
+      32.343968
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "11aba924109be2b1782f22301344b65c1f1e09e273ad529e1e871ca00b4f548d",
+       "bytes": 1661386
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grep_whole_folder_count",
+   "pin": null,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.25927734375,
+   "load_1m_after": 0.25927734375,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/bgrep",
+      "-c",
+      "NEEDLE_A",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/tree"
+     ],
+     "median_ms": 10.199236,
+     "min_ms": 9.910418,
+     "p25_ms": 10.005334,
+     "p75_ms": 10.291489,
+     "samples_ms": [
+      10.196855,
+      10.235637,
+      10.308813,
+      10.283057,
+      10.962779,
+      10.291489,
+      10.561677,
+      9.999892,
+      10.005334,
+      9.910418,
+      10.038813,
+      10.199236,
+      10.249312,
+      10.103403,
+      9.94543
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "007352efe98137ed5d4bebbcc9b172c2287364fd3158c69bb56045318e6af48f",
+       "bytes": 28861
+      },
+      {
+       "sha256": "0ba714de4bbc572a8126796f2e445b37d4b9f48826d91bafb340453694766244",
+       "bytes": 28861
+      },
+      {
+       "sha256": "0ddf782e8004839aa6d2f1d2c2612916ec9763b7844d0cc681175e363476ab79",
+       "bytes": 28861
+      },
+      {
+       "sha256": "40eb9877510b3f0babc501583063851a330f73a806ddd13a2a52718bac6f9217",
+       "bytes": 28861
+      },
+      {
+       "sha256": "53a47f64e8af5f56b5bf062778eadf98724f6b40fd90dc564d2b030a4344c583",
+       "bytes": 28861
+      },
+      {
+       "sha256": "63c48c83b1d8e61d1a4e48b7205550a783c098b2676667226c2203fbd9d9c65f",
+       "bytes": 28861
+      },
+      {
+       "sha256": "6c97fc1de2a103b5179324a9e9c5e132efffa146520c9d71bf1054d1e550b654",
+       "bytes": 28861
+      },
+      {
+       "sha256": "7854f504849ba89bae040487a48f620c683c12026e6c3bfb67764699d0cb60b2",
+       "bytes": 28861
+      },
+      {
+       "sha256": "84e6eca7f437a8aa6aedebaf8105dd456b5e475b5c88bfa5708adc676249c3ab",
+       "bytes": 28861
+      },
+      {
+       "sha256": "85a4a5cb5583d5aa57e91a0d1223d65996e0bac3568f4f86cae7992722769a15",
+       "bytes": 28861
+      },
+      {
+       "sha256": "8bd900e4cbe002febf80ecdcb97a5666d8c745918131b83eb0ce4470e6ec901e",
+       "bytes": 28861
+      },
+      {
+       "sha256": "9229eaeb312ba3a41e25642d9ba6ca1a9808967214c8b69621b6b7c3c03229bf",
+       "bytes": 28861
+      },
+      {
+       "sha256": "c56d693489b5f34783cd11ed5da0671c4ee96b3516368eaaea93e874757fb207",
+       "bytes": 28861
+      },
+      {
+       "sha256": "d7da54b6b197e4c87fd3952400381951fd1ac64f301b27f2a9d59f73ff490b7b",
+       "bytes": 28861
+      },
+      {
+       "sha256": "fe3f11124ea48602f7c06cec3416e57f7c5a8b6a740f973c7b89ea207421baf3",
+       "bytes": 28861
+      }
+     ]
+    },
+    {
+     "name": "ripgrep-14.1.0",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/vendor/rg14/usr/bin/rg",
+      "-c",
+      "NEEDLE_A",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/tree"
+     ],
+     "median_ms": 15.796371,
+     "min_ms": 13.666141,
+     "p25_ms": 14.611243,
+     "p75_ms": 16.184093,
+     "samples_ms": [
+      16.08679,
+      16.023306,
+      16.337316,
+      16.184093,
+      17.292777,
+      15.125166,
+      16.134885,
+      14.665149,
+      14.78633,
+      14.611243,
+      16.490173,
+      14.41206,
+      15.796371,
+      14.58402,
+      13.666141
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "106236a7a8550fd892b525ce74e7191620486f813e42e77fab6b32cea76105bc",
+       "bytes": 28861
+      },
+      {
+       "sha256": "122f3b79699298352c9e39f5e8d5ce4892e2c0beb7239f8f2d7c3902d8d7ac54",
+       "bytes": 28861
+      },
+      {
+       "sha256": "1f5b3cb53bf9ea9176bddf7dec05d07cc173e5ad0e83993cd5d3416325ea6b1d",
+       "bytes": 28861
+      },
+      {
+       "sha256": "345ead6d420f3dbca78f6b381ff5a6302e02fbe2f06577e33c01cdb0c2a980ba",
+       "bytes": 28861
+      },
+      {
+       "sha256": "388bab0dfd92ca34d0a963dd6faf41f69a4cd20d936900ba7f7f5b0548048244",
+       "bytes": 28861
+      },
+      {
+       "sha256": "3b7b7abff7652f4165c3058079e88cd6b636bcfe2eac09bf9b70ce24051094bd",
+       "bytes": 28861
+      },
+      {
+       "sha256": "582d950a541f8c51ce0fe709a76e54d80863fc11c78bac166950bd02b19659ba",
+       "bytes": 28861
+      },
+      {
+       "sha256": "6e08f3a050c0099c633a2cacc29361382dc7b6afe8562802b1268d6f21fc5147",
+       "bytes": 28861
+      },
+      {
+       "sha256": "8573a41245397784539c8890d56de43458a9f356c47ec02a209d5d767e65a197",
+       "bytes": 28861
+      },
+      {
+       "sha256": "9b65e13ef6f6f34a9239d5088eb00cf6496eb2f82a555f9002ee4db427b99b27",
+       "bytes": 28861
+      },
+      {
+       "sha256": "9c2be515b17a937dd796eae2b913b503878e7a1a50d63f42fd41fb363bda3ec9",
+       "bytes": 28861
+      },
+      {
+       "sha256": "9e2aa8310f676d953b997d959b577ec531558139a070c78a47140ae3b7e586cc",
+       "bytes": 28861
+      },
+      {
+       "sha256": "e49ba05f03e0dc69cd827cffcdab4d12e865cd6c7786bde1f2dd279661be59af",
+       "bytes": 28861
+      },
+      {
+       "sha256": "e6184624ed1200d116fa4f459d6ef9fcc2e3722133ba02b1ab17e456a7f581cf",
+       "bytes": 28861
+      },
+      {
+       "sha256": "ea0e303591000fb9337f80a35b97f8a1cd0b97b456a779be8ca201a6c69cd32d",
+       "bytes": 28861
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tools_filter_json",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.25927734375,
+   "load_1m_after": 0.423828125,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/bjq",
+      "-r",
+      ".[] | select(.status >= 500) | .id",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/array15m.json"
+     ],
+     "median_ms": 24.232994,
+     "min_ms": 21.80196,
+     "p25_ms": 22.313647,
+     "p75_ms": 24.978334,
+     "samples_ms": [
+      24.483733,
+      21.80196,
+      24.673435,
+      21.898104,
+      25.11617,
+      22.313647,
+      24.232994,
+      22.353255,
+      25.277789,
+      22.350101,
+      24.59414,
+      21.859439,
+      24.978334,
+      22.816866,
+      25.0144
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "745647943717b4cb9ef3e64cd2505667fc128c9a070896a1d51ca63c21d8b625",
+       "bytes": 58069
+      }
+     ]
+    },
+    {
+     "name": "jq-1.7",
+     "argv": [
+      "jq",
+      "-r",
+      ".[] | select(.status >= 500) | .id",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/array15m.json"
+     ],
+     "median_ms": 367.125578,
+     "min_ms": 355.691609,
+     "p25_ms": 360.90464,
+     "p75_ms": 371.634815,
+     "samples_ms": [
+      366.664665,
+      360.90464,
+      368.263409,
+      357.827136,
+      376.589721,
+      359.968349,
+      369.549624,
+      361.184173,
+      371.634815,
+      363.301846,
+      371.977472,
+      355.691609,
+      370.807431,
+      372.7166,
+      367.125578
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "745647943717b4cb9ef3e64cd2505667fc128c9a070896a1d51ca63c21d8b625",
+       "bytes": 58069
+      }
+     ]
+    },
+    {
+     "name": "jaq-3.2.0",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/vendor/jaq",
+      "-r",
+      ".[] | select(.status >= 500) | .id",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/array15m.json"
+     ],
+     "median_ms": 310.145374,
+     "min_ms": 303.770458,
+     "p25_ms": 305.383034,
+     "p75_ms": 392.461293,
+     "samples_ms": [
+      307.313316,
+      395.036326,
+      306.665194,
+      310.306611,
+      307.442147,
+      396.496519,
+      303.770458,
+      310.801394,
+      305.383034,
+      392.461293,
+      311.096735,
+      310.145374,
+      304.164148,
+      393.726169,
+      303.874385
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "745647943717b4cb9ef3e64cd2505667fc128c9a070896a1d51ca63c21d8b625",
+       "bytes": 58069
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tools_sum_column",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.423828125,
+   "load_1m_after": 0.47021484375,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/bawk",
+      "-F",
+      "\\t",
+      "{s+=$3} END{printf \"%.0f\\n\", s}",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/rows500k.tsv"
+     ],
+     "median_ms": 7.849762,
+     "min_ms": 7.656953,
+     "p25_ms": 7.714416,
+     "p75_ms": 8.075276,
+     "samples_ms": [
+      8.153377,
+      7.814178,
+      7.9045,
+      7.714416,
+      7.781031,
+      7.656953,
+      7.922127,
+      7.662947,
+      7.849762,
+      7.687119,
+      8.373606,
+      7.948322,
+      8.237941,
+      7.722577,
+      8.075276
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "cac631019951062158021d18d23f8a8b3fe930e41a1ae128b9cebf259872a821",
+       "bytes": 12
+      }
+     ]
+    },
+    {
+     "name": "gawk",
+     "argv": [
+      "gawk",
+      "-F",
+      "\\t",
+      "{s+=$3} END{printf \"%.0f\\n\", s}",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/rows500k.tsv"
+     ],
+     "median_ms": 150.830122,
+     "min_ms": 150.400446,
+     "p25_ms": 150.62662,
+     "p75_ms": 150.950623,
+     "samples_ms": [
+      150.400446,
+      150.950623,
+      151.510772,
+      150.62662,
+      150.830122,
+      150.816311,
+      150.590163,
+      150.703338,
+      152.261727,
+      150.661306,
+      150.524028,
+      150.950508,
+      150.915723,
+      150.942288,
+      152.673661
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "cac631019951062158021d18d23f8a8b3fe930e41a1ae128b9cebf259872a821",
+       "bytes": 12
+      }
+     ]
+    },
+    {
+     "name": "mawk",
+     "argv": [
+      "mawk",
+      "-F",
+      "\\t",
+      "{s+=$3} END{printf \"%.0f\\n\", s}",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/corpus/rows500k.tsv"
+     ],
+     "median_ms": 70.617183,
+     "min_ms": 70.448763,
+     "p25_ms": 70.515837,
+     "p75_ms": 71.046665,
+     "samples_ms": [
+      70.95745,
+      70.480559,
+      70.617183,
+      70.456443,
+      71.046665,
+      70.515837,
+      70.448763,
+      70.591345,
+      70.591256,
+      71.384465,
+      70.683993,
+      71.506925,
+      70.873328,
+      71.257349,
+      70.606955
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "cac631019951062158021d18d23f8a8b3fe930e41a1ae128b9cebf259872a821",
+       "bytes": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "json_gsoc",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.47021484375,
+   "load_1m_after": 0.5126953125,
+   "candidates": [
+    {
+     "name": "blood-pull-rel",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/blood-json-rel",
+      "pull",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/gsoc-2018.json",
+      "20"
+     ],
+     "median_ms": 84.307767,
+     "min_ms": 83.808163,
+     "p25_ms": 83.99943,
+     "p75_ms": 84.533544,
+     "samples_ms": [
+      84.307767,
+      84.121398,
+      83.808163,
+      84.050897,
+      83.94003,
+      84.414173,
+      83.889906,
+      83.99943,
+      85.880973,
+      84.533544,
+      84.320558,
+      84.800281,
+      84.324943,
+      84.243981,
+      84.59717
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "6d043eb0804289ce94a9b491d723b65456aac1a233337b29a2d2ce1cdbb66734",
+       "bytes": 202
+      }
+     ]
+    },
+    {
+     "name": "blood-pull-thin",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/blood-json-thin",
+      "pull",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/gsoc-2018.json",
+      "20"
+     ],
+     "median_ms": 82.434154,
+     "min_ms": 82.093593,
+     "p25_ms": 82.162757,
+     "p75_ms": 82.790315,
+     "samples_ms": [
+      82.434154,
+      82.162757,
+      82.198753,
+      82.093593,
+      82.179533,
+      82.095547,
+      82.125461,
+      82.313448,
+      82.753756,
+      82.613442,
+      82.790315,
+      82.725394,
+      82.888024,
+      83.059283,
+      83.096323
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "6d043eb0804289ce94a9b491d723b65456aac1a233337b29a2d2ce1cdbb66734",
+       "bytes": 202
+      }
+     ]
+    },
+    {
+     "name": "simdjson-od-reuse",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/simdjson-bench",
+      "ondemand-reuse",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/gsoc-2018.json",
+      "20"
+     ],
+     "median_ms": 88.805712,
+     "min_ms": 88.081584,
+     "p25_ms": 88.385732,
+     "p75_ms": 89.468429,
+     "samples_ms": [
+      88.283314,
+      88.385732,
+      88.495203,
+      88.184739,
+      88.402433,
+      88.432568,
+      88.081584,
+      89.367212,
+      88.81193,
+      89.821318,
+      88.805712,
+      89.98659,
+      89.191493,
+      89.926944,
+      89.468429
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "6d043eb0804289ce94a9b491d723b65456aac1a233337b29a2d2ce1cdbb66734",
+       "bytes": 202
+      }
+     ]
+    },
+    {
+     "name": "simdjson-od",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/simdjson-bench",
+      "ondemand",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/gsoc-2018.json",
+      "20"
+     ],
+     "median_ms": 90.015622,
+     "min_ms": 89.08298,
+     "p25_ms": 89.394553,
+     "p75_ms": 90.227341,
+     "samples_ms": [
+      89.561581,
+      89.260152,
+      89.08298,
+      91.649125,
+      89.613192,
+      89.31581,
+      89.394553,
+      89.955945,
+      90.174074,
+      90.227341,
+      90.015622,
+      90.449686,
+      90.139711,
+      90.754922,
+      90.120399
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "6d043eb0804289ce94a9b491d723b65456aac1a233337b29a2d2ce1cdbb66734",
+       "bytes": 202
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "json_canada",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.5126953125,
+   "load_1m_after": 0.5517578125,
+   "candidates": [
+    {
+     "name": "blood-pull-rel",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/blood-json-rel",
+      "pull",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/canada.json",
+      "20"
+     ],
+     "median_ms": 42.247607,
+     "min_ms": 41.765352,
+     "p25_ms": 42.126389,
+     "p75_ms": 42.344222,
+     "samples_ms": [
+      42.134587,
+      41.95003,
+      42.275208,
+      42.200287,
+      42.285786,
+      42.532654,
+      42.312479,
+      42.395222,
+      42.126389,
+      42.247607,
+      42.397825,
+      42.344222,
+      41.82968,
+      42.128099,
+      41.765352
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "61a4ed54c8173a3f06942617521519fb0a0876a671d3f03661f30a4c63e7e844",
+       "bytes": 196
+      }
+     ]
+    },
+    {
+     "name": "blood-pull-thin",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/blood-json-thin",
+      "pull",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/canada.json",
+      "20"
+     ],
+     "median_ms": 38.591191,
+     "min_ms": 37.769022,
+     "p25_ms": 38.207186,
+     "p75_ms": 38.762565,
+     "samples_ms": [
+      39.205194,
+      38.838747,
+      39.095166,
+      38.762565,
+      38.60723,
+      38.761889,
+      38.591191,
+      38.440912,
+      38.727485,
+      38.207186,
+      38.057973,
+      38.387897,
+      37.983945,
+      38.387324,
+      37.769022
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "61a4ed54c8173a3f06942617521519fb0a0876a671d3f03661f30a4c63e7e844",
+       "bytes": 196
+      }
+     ]
+    },
+    {
+     "name": "simdjson-od-reuse",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/simdjson-bench",
+      "ondemand-reuse",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/canada.json",
+      "20"
+     ],
+     "median_ms": 58.543197,
+     "min_ms": 56.706717,
+     "p25_ms": 58.196227,
+     "p75_ms": 59.044893,
+     "samples_ms": [
+      58.538604,
+      58.578954,
+      58.549048,
+      58.543197,
+      57.706176,
+      61.562099,
+      57.99759,
+      59.452979,
+      59.044893,
+      58.196227,
+      58.400502,
+      59.088044,
+      58.684768,
+      56.706717,
+      58.367686
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "61a4ed54c8173a3f06942617521519fb0a0876a671d3f03661f30a4c63e7e844",
+       "bytes": 196
+      }
+     ]
+    },
+    {
+     "name": "simdjson-od",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/simdjson-bench",
+      "ondemand",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/canada.json",
+      "20"
+     ],
+     "median_ms": 59.104692,
+     "min_ms": 58.398826,
+     "p25_ms": 58.627101,
+     "p75_ms": 59.59127,
+     "samples_ms": [
+      59.291498,
+      58.398826,
+      59.104692,
+      59.047327,
+      59.060776,
+      59.432112,
+      59.593988,
+      59.698324,
+      58.627101,
+      59.197453,
+      59.852442,
+      59.59127,
+      58.624419,
+      58.415856,
+      59.005563
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "61a4ed54c8173a3f06942617521519fb0a0876a671d3f03661f30a4c63e7e844",
+       "bytes": 196
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "json_citm_catalog",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.5517578125,
+   "load_1m_after": 0.5517578125,
+   "candidates": [
+    {
+     "name": "blood-pull-rel",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/blood-json-rel",
+      "pull",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/citm_catalog.json",
+      "30"
+     ],
+     "median_ms": 25.99573,
+     "min_ms": 25.443874,
+     "p25_ms": 25.852696,
+     "p75_ms": 26.107088,
+     "samples_ms": [
+      25.852696,
+      26.08943,
+      25.864761,
+      25.443874,
+      26.25633,
+      25.968124,
+      26.081817,
+      25.908749,
+      25.763617,
+      26.369409,
+      26.072477,
+      25.99573,
+      26.107088,
+      26.128022,
+      25.697089
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "ffda46645f480076de119fc1dcb191404c7cdacd359e8a60c805f780c7dddbf8",
+       "bytes": 214
+      }
+     ]
+    },
+    {
+     "name": "blood-pull-thin",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/blood-json-thin",
+      "pull",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/citm_catalog.json",
+      "30"
+     ],
+     "median_ms": 25.527647,
+     "min_ms": 25.024736,
+     "p25_ms": 25.388849,
+     "p75_ms": 25.616889,
+     "samples_ms": [
+      25.555732,
+      25.540661,
+      25.505516,
+      25.794513,
+      25.616889,
+      25.302805,
+      25.527647,
+      26.208188,
+      25.416269,
+      25.024736,
+      25.074715,
+      26.105575,
+      25.435952,
+      25.581496,
+      25.388849
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "ffda46645f480076de119fc1dcb191404c7cdacd359e8a60c805f780c7dddbf8",
+       "bytes": 214
+      }
+     ]
+    },
+    {
+     "name": "simdjson-od-reuse",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/simdjson-bench",
+      "ondemand-reuse",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/citm_catalog.json",
+      "30"
+     ],
+     "median_ms": 23.499434,
+     "min_ms": 23.220136,
+     "p25_ms": 23.386215,
+     "p75_ms": 23.591065,
+     "samples_ms": [
+      23.577375,
+      23.709989,
+      23.514093,
+      23.220136,
+      23.49477,
+      23.428125,
+      23.375318,
+      23.386215,
+      23.576059,
+      23.825894,
+      23.740985,
+      23.591065,
+      23.39845,
+      23.322712,
+      23.499434
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "ffda46645f480076de119fc1dcb191404c7cdacd359e8a60c805f780c7dddbf8",
+       "bytes": 214
+      }
+     ]
+    },
+    {
+     "name": "simdjson-od",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/simdjson-bench",
+      "ondemand",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/json/citm_catalog.json",
+      "30"
+     ],
+     "median_ms": 23.854967,
+     "min_ms": 23.488804,
+     "p25_ms": 23.733715,
+     "p75_ms": 24.001411,
+     "samples_ms": [
+      23.855366,
+      26.371621,
+      23.751767,
+      23.539248,
+      23.902093,
+      23.890528,
+      23.488804,
+      23.77667,
+      24.025734,
+      23.813441,
+      23.733715,
+      24.031214,
+      23.854967,
+      23.559447,
+      24.001411
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "ffda46645f480076de119fc1dcb191404c7cdacd359e8a60c805f780c7dddbf8",
+       "bytes": 214
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zlib_level_1",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.5517578125,
+   "load_1m_after": 0.751953125,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/zlib-blood",
+      "zc",
+      "1",
+      "1",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/dickens",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mozilla",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mr",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/nci",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/ooffice",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/osdb",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/reymont",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/samba",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/sao",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/webster",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/x-ray",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/xml"
+     ],
+     "median_ms": 769.061849,
+     "min_ms": 748.757573,
+     "p25_ms": 760.875578,
+     "p75_ms": 771.377747,
+     "samples_ms": [
+      771.377747,
+      770.314363,
+      760.875578,
+      748.757573,
+      760.174615,
+      761.320914,
+      774.192293,
+      765.469317,
+      763.924062,
+      758.79523,
+      770.940872,
+      769.061849,
+      773.455529,
+      770.308674,
+      778.772669
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "a2ebfb01589194fd50efef56e0c86ee3d54e5f30f3971fd69a018d094dd28ebb",
+       "bytes": 16
+      }
+     ]
+    },
+    {
+     "name": "libdeflate",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/zlib-libdeflate",
+      "zc",
+      "1",
+      "1",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/dickens",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mozilla",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mr",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/nci",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/ooffice",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/osdb",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/reymont",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/samba",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/sao",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/webster",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/x-ray",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/xml"
+     ],
+     "median_ms": 1214.680548,
+     "min_ms": 1198.459804,
+     "p25_ms": 1208.776601,
+     "p75_ms": 1216.1973,
+     "samples_ms": [
+      1218.833782,
+      1216.1973,
+      1208.691651,
+      1198.459804,
+      1203.982189,
+      1208.776601,
+      1240.238247,
+      1214.680548,
+      1215.397087,
+      1209.844543,
+      1213.175161,
+      1220.189168,
+      1215.917252,
+      1215.083182,
+      1214.016207
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "a2ebfb01589194fd50efef56e0c86ee3d54e5f30f3971fd69a018d094dd28ebb",
+       "bytes": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zlib_level_6",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 0.751953125,
+   "load_1m_after": 1.08740234375,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/zlib-blood",
+      "zc",
+      "1",
+      "6",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/dickens",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mozilla",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mr",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/nci",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/ooffice",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/osdb",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/reymont",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/samba",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/sao",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/webster",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/x-ray",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/xml"
+     ],
+     "median_ms": 1764.44674,
+     "min_ms": 1758.58064,
+     "p25_ms": 1760.664839,
+     "p75_ms": 1768.443261,
+     "samples_ms": [
+      1773.781792,
+      1762.072371,
+      1768.443261,
+      1759.865078,
+      1764.44674,
+      1862.068875,
+      1772.667494,
+      1763.275275,
+      1766.78662,
+      1767.898624,
+      1765.902108,
+      1762.333352,
+      1758.58064,
+      1760.664839,
+      1759.386808
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "a2ebfb01589194fd50efef56e0c86ee3d54e5f30f3971fd69a018d094dd28ebb",
+       "bytes": 16
+      }
+     ]
+    },
+    {
+     "name": "libdeflate",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/zlib-libdeflate",
+      "zc",
+      "1",
+      "6",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/dickens",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mozilla",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mr",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/nci",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/ooffice",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/osdb",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/reymont",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/samba",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/sao",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/webster",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/x-ray",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/xml"
+     ],
+     "median_ms": 2418.539816,
+     "min_ms": 2409.618452,
+     "p25_ms": 2412.143026,
+     "p75_ms": 2440.487949,
+     "samples_ms": [
+      2440.487949,
+      2419.690612,
+      2415.242936,
+      2412.345077,
+      2417.408151,
+      2441.063096,
+      2431.808257,
+      2468.906689,
+      2441.719227,
+      2420.989262,
+      2418.539816,
+      2411.919896,
+      2411.680112,
+      2412.143026,
+      2409.618452
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "a2ebfb01589194fd50efef56e0c86ee3d54e5f30f3971fd69a018d094dd28ebb",
+       "bytes": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zlib_level_9",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 1.08740234375,
+   "load_1m_after": 1.068359375,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/zlib-blood",
+      "zc",
+      "1",
+      "9",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/dickens",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mozilla",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mr",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/nci",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/ooffice",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/osdb",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/reymont",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/samba",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/sao",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/webster",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/x-ray",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/xml"
+     ],
+     "median_ms": 3611.516373,
+     "min_ms": 3594.893908,
+     "p25_ms": 3607.575973,
+     "p75_ms": 3628.678164,
+     "samples_ms": [
+      3611.883154,
+      3608.25362,
+      3608.142088,
+      3594.893908,
+      3599.852272,
+      3609.250472,
+      3633.603299,
+      3611.516373,
+      3606.921406,
+      3616.289186,
+      3628.678164,
+      3642.604307,
+      3620.294603,
+      3607.575973,
+      3633.865014
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "a2ebfb01589194fd50efef56e0c86ee3d54e5f30f3971fd69a018d094dd28ebb",
+       "bytes": 16
+      }
+     ]
+    },
+    {
+     "name": "libdeflate",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/zlib-libdeflate",
+      "zc",
+      "1",
+      "9",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/dickens",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mozilla",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mr",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/nci",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/ooffice",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/osdb",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/reymont",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/samba",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/sao",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/webster",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/x-ray",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/xml"
+     ],
+     "median_ms": 4982.357733,
+     "min_ms": 4976.219429,
+     "p25_ms": 4979.813558,
+     "p75_ms": 5002.393213,
+     "samples_ms": [
+      5004.051662,
+      4981.447004,
+      4979.279029,
+      4977.375451,
+      4979.813558,
+      5022.156923,
+      4986.037042,
+      4985.575042,
+      4976.219429,
+      4982.357733,
+      4983.886604,
+      4982.155182,
+      4980.448716,
+      5002.393213,
+      5010.735308
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "a2ebfb01589194fd50efef56e0c86ee3d54e5f30f3971fd69a018d094dd28ebb",
+       "bytes": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zlib_decompress",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 1.068359375,
+   "load_1m_after": 1.033203125,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/zlib-blood",
+      "zd",
+      "3",
+      "6",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/zdump",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/dickens",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mozilla",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mr",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/nci",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/ooffice",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/osdb",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/reymont",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/samba",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/sao",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/webster",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/x-ray",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/xml"
+     ],
+     "median_ms": 981.178952,
+     "min_ms": 963.885662,
+     "p25_ms": 969.289911,
+     "p75_ms": 987.295927,
+     "samples_ms": [
+      972.934057,
+      969.289911,
+      968.866612,
+      966.271471,
+      963.885662,
+      971.699645,
+      987.295927,
+      989.148892,
+      988.830897,
+      1004.371204,
+      981.178952,
+      973.862893,
+      981.658388,
+      983.566723,
+      981.817101
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "61350f38e6d1944c79efb0a5ebe8568756dfb479ad2e652a62abdf551810f37e",
+       "bytes": 51
+      }
+     ]
+    },
+    {
+     "name": "libdeflate",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/zlib-libdeflate",
+      "zd",
+      "3",
+      "6",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/zdump",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/dickens",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mozilla",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/mr",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/nci",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/ooffice",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/osdb",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/reymont",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/samba",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/sao",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/webster",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/x-ray",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/silesia/xml"
+     ],
+     "median_ms": 1190.31557,
+     "min_ms": 1172.658108,
+     "p25_ms": 1174.992627,
+     "p75_ms": 1202.680525,
+     "samples_ms": [
+      1177.173314,
+      1190.31557,
+      1173.395366,
+      1174.992627,
+      1172.658108,
+      1174.362069,
+      1178.00358,
+      1214.338441,
+      1208.275492,
+      1202.680525,
+      1207.028755,
+      1190.289126,
+      1201.979716,
+      1196.223912,
+      1191.692765
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "61350f38e6d1944c79efb0a5ebe8568756dfb479ad2e652a62abdf551810f37e",
+       "bytes": 51
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "floats_map_coordinates",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 1.033203125,
+   "load_1m_after": 1.11083984375,
+   "candidates": [
+    {
+     "name": "blood-rel",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/float_blood_rel",
+      "--iters",
+      "20",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/float/canada.txt"
+     ],
+     "median_ms": 29.325975,
+     "min_ms": 29.106385,
+     "p25_ms": 29.25545,
+     "p75_ms": 29.985312,
+     "samples_ms": [
+      29.433713,
+      29.323623,
+      29.106385,
+      29.25545,
+      29.315854,
+      30.01606,
+      29.235816,
+      29.176585,
+      29.325975,
+      29.53636,
+      30.424478,
+      29.322077,
+      29.985312,
+      30.869861,
+      29.476841
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "c346c28cb3eb87a7ea0b1b0f8897abc0789f2bbe5c337b1598ec1ab92051aa85",
+       "bytes": 56
+      }
+     ]
+    },
+    {
+     "name": "blood-thin",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/float_blood_thin",
+      "--iters",
+      "20",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/float/canada.txt"
+     ],
+     "median_ms": 30.458694,
+     "min_ms": 30.283986,
+     "p25_ms": 30.383125,
+     "p75_ms": 31.03831,
+     "samples_ms": [
+      30.428637,
+      30.318669,
+      30.283986,
+      33.70449,
+      30.458694,
+      31.282078,
+      30.324637,
+      30.475225,
+      30.396295,
+      30.383125,
+      36.733855,
+      30.558956,
+      30.442239,
+      30.560168,
+      31.03831
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "c346c28cb3eb87a7ea0b1b0f8897abc0789f2bbe5c337b1598ec1ab92051aa85",
+       "bytes": 56
+      }
+     ]
+    },
+    {
+     "name": "fast_float-memchr",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/float_fast_float",
+      "--iters",
+      "20",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/float/canada.txt"
+     ],
+     "median_ms": 36.90708,
+     "min_ms": 36.717013,
+     "p25_ms": 36.765948,
+     "p75_ms": 38.705306,
+     "samples_ms": [
+      36.717013,
+      36.740811,
+      36.765948,
+      48.508656,
+      36.755315,
+      40.360622,
+      36.830082,
+      36.828247,
+      37.042038,
+      36.786005,
+      38.705306,
+      39.184319,
+      37.644106,
+      36.90708,
+      36.931775
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "c346c28cb3eb87a7ea0b1b0f8897abc0789f2bbe5c337b1598ec1ab92051aa85",
+       "bytes": 56
+      }
+     ]
+    },
+    {
+     "name": "fast_float-stream",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/float_fast_float_stream",
+      "--iters",
+      "20",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/float/canada.txt"
+     ],
+     "median_ms": 36.723613,
+     "min_ms": 36.533518,
+     "p25_ms": 36.662234,
+     "p75_ms": 37.392571,
+     "samples_ms": [
+      36.662234,
+      36.683786,
+      36.533518,
+      36.778341,
+      36.723613,
+      36.778852,
+      36.740652,
+      36.663089,
+      36.609035,
+      38.335025,
+      36.639525,
+      36.666917,
+      39.915354,
+      37.763586,
+      37.392571
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "c346c28cb3eb87a7ea0b1b0f8897abc0789f2bbe5c337b1598ec1ab92051aa85",
+       "bytes": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "floats_long_decimals",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 1.11083984375,
+   "load_1m_after": 1.09326171875,
+   "candidates": [
+    {
+     "name": "blood-rel",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/float_blood_rel",
+      "--iters",
+      "5",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/float/floats_hard.txt"
+     ],
+     "median_ms": 121.566069,
+     "min_ms": 120.549303,
+     "p25_ms": 120.723845,
+     "p75_ms": 122.177991,
+     "samples_ms": [
+      122.038301,
+      122.177991,
+      122.76162,
+      122.54353,
+      122.51647,
+      120.62866,
+      121.25582,
+      120.762811,
+      120.888969,
+      121.566069,
+      120.549303,
+      120.723845,
+      120.555432,
+      121.846994,
+      121.705577
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "bf70e2f0759ecaeff41db7ea55cfb02cd6590134998e7c42e5f9e569c9f3d293",
+       "bytes": 56
+      }
+     ]
+    },
+    {
+     "name": "blood-thin",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/float_blood_thin",
+      "--iters",
+      "5",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/float/floats_hard.txt"
+     ],
+     "median_ms": 117.588738,
+     "min_ms": 116.317403,
+     "p25_ms": 116.965891,
+     "p75_ms": 117.913315,
+     "samples_ms": [
+      119.659683,
+      117.537939,
+      117.913315,
+      117.805291,
+      117.671074,
+      116.317403,
+      118.078506,
+      116.9387,
+      117.165244,
+      117.779002,
+      117.099097,
+      116.746714,
+      119.228657,
+      116.965891,
+      117.588738
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "bf70e2f0759ecaeff41db7ea55cfb02cd6590134998e7c42e5f9e569c9f3d293",
+       "bytes": 56
+      }
+     ]
+    },
+    {
+     "name": "fast_float-memchr",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/float_fast_float",
+      "--iters",
+      "5",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/float/floats_hard.txt"
+     ],
+     "median_ms": 240.883613,
+     "min_ms": 238.977466,
+     "p25_ms": 239.960263,
+     "p75_ms": 241.888221,
+     "samples_ms": [
+      244.193908,
+      242.610045,
+      240.923003,
+      241.888221,
+      242.323517,
+      240.33794,
+      241.681487,
+      238.977466,
+      239.556535,
+      240.883613,
+      240.720648,
+      239.551142,
+      239.960263,
+      240.839175,
+      241.839332
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "bf70e2f0759ecaeff41db7ea55cfb02cd6590134998e7c42e5f9e569c9f3d293",
+       "bytes": 56
+      }
+     ]
+    },
+    {
+     "name": "fast_float-stream",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/float_fast_float_stream",
+      "--iters",
+      "5",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/float/floats_hard.txt"
+     ],
+     "median_ms": 228.44955,
+     "min_ms": 226.924763,
+     "p25_ms": 228.001098,
+     "p75_ms": 229.038445,
+     "samples_ms": [
+      231.736975,
+      228.159523,
+      229.038445,
+      229.565638,
+      228.382816,
+      228.44955,
+      229.338575,
+      227.460621,
+      228.077146,
+      228.001098,
+      228.89281,
+      226.924763,
+      227.734683,
+      228.533806,
+      228.747311
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "bf70e2f0759ecaeff41db7ea55cfb02cd6590134998e7c42e5f9e569c9f3d293",
+       "bytes": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "images_jpeg_4k",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 1.09326171875,
+   "load_1m_after": 1.078125,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/img-blood",
+      "dec_lossy",
+      "10",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/image/photo_4k_420_q85.jpg"
+     ],
+     "median_ms": 299.166915,
+     "min_ms": 295.429505,
+     "p25_ms": 296.093948,
+     "p75_ms": 302.131409,
+     "samples_ms": [
+      297.336089,
+      295.429505,
+      295.888619,
+      296.093948,
+      297.140386,
+      295.873745,
+      301.554071,
+      302.131409,
+      299.828753,
+      299.166915,
+      306.702745,
+      297.66212,
+      315.862821,
+      301.002907,
+      305.90752
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "c1e1f3a1f5d77826c62cba8768036cd7d94d819a68d9927733c1bd8fab4de192",
+       "bytes": 32
+      }
+     ]
+    },
+    {
+     "name": "libjpeg-turbo",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/img-c",
+      "dec_lossy",
+      "10",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/image/photo_4k_420_q85.jpg"
+     ],
+     "median_ms": 291.115405,
+     "min_ms": 288.102017,
+     "p25_ms": 288.439199,
+     "p75_ms": 296.180104,
+     "samples_ms": [
+      289.941307,
+      288.25588,
+      288.273717,
+      288.102017,
+      288.439199,
+      289.609472,
+      291.115405,
+      304.184165,
+      297.20524,
+      290.011879,
+      292.321984,
+      296.356863,
+      296.180104,
+      293.18013,
+      293.209713
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "c1e1f3a1f5d77826c62cba8768036cd7d94d819a68d9927733c1bd8fab4de192",
+       "bytes": 32
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "images_lossless_webp",
+   "pin": 2,
+   "runs": 15,
+   "warmup": 3,
+   "load_1m_before": 1.078125,
+   "load_1m_after": 1.07177734375,
+   "candidates": [
+    {
+     "name": "blood",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/img-blood",
+      "dec",
+      "10",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/image/ui_4k_vp8l.webp"
+     ],
+     "median_ms": 123.161129,
+     "min_ms": 121.571743,
+     "p25_ms": 122.195538,
+     "p75_ms": 125.873242,
+     "samples_ms": [
+      123.855919,
+      121.571743,
+      123.177755,
+      122.664592,
+      128.513065,
+      122.939623,
+      123.161129,
+      122.195538,
+      121.648027,
+      122.13046,
+      128.530277,
+      125.171134,
+      126.54176,
+      125.873242,
+      123.143705
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "52d55adc8f885ae2ce48eaec6580f13e36f1498afc543d96f738211b5a7a5163",
+       "bytes": 53
+      }
+     ]
+    },
+    {
+     "name": "libwebp",
+     "argv": [
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/bin/img-c",
+      "dec",
+      "10",
+      "-",
+      "/workspace/ai-content-loop/experiments/2026-12-30-blood-website-bench/data/image/ui_4k_vp8l.webp"
+     ],
+     "median_ms": 172.778037,
+     "min_ms": 168.891696,
+     "p25_ms": 170.966951,
+     "p75_ms": 174.501817,
+     "samples_ms": [
+      174.501817,
+      169.229024,
+      173.01221,
+      170.296911,
+      174.28245,
+      185.092094,
+      175.313178,
+      168.891696,
+      170.966951,
+      171.067944,
+      173.008902,
+      172.778037,
+      171.492248,
+      172.560402,
+      176.135776
+     ],
+     "exit_codes": [
+      0
+     ],
+     "stdout": [
+      {
+       "sha256": "52d55adc8f885ae2ce48eaec6580f13e36f1498afc543d96f738211b5a7a5163",
+       "bytes": 53
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

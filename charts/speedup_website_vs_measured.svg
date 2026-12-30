@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="660" font-family="sans-serif" font-size="12">
+<rect width="980" height="660" fill="white"/>
+<text x="250" y="30" font-size="17" font-weight="bold">Blood website speed claims vs measured (rival time / Blood time)</text>
+<rect x="250" y="42" width="14" height="10" fill="#888"/><text x="268" y="51">website</text>
+<rect x="340" y="42" width="14" height="10" fill="#2e8b57"/><text x="358" y="51">measured (green holds, amber smaller, red fails)</text>
+<text x="242" y="87" text-anchor="end">grep: 50 MB log, regex</text>
+<rect x="361.6031624929093" y="72" width="138.93333274468375" height="11" fill="#888"/>
+<text x="504.53649523759304" y="81" fill="#444">2.37x</text>
+<rect x="361.6031624929093" y="84" width="157.0953653962889" height="11" fill="#2e8b57"/>
+<text x="522.6985278891982" y="94" fill="#222">2.65x</text>
+<text x="242" y="117" text-anchor="end">grep: source code, words</text>
+<rect x="361.6031624929093" y="102" width="118.69029168188126" height="11" fill="#888"/>
+<text x="484.29345417479055" y="111" fill="#444">2.09x</text>
+<rect x="361.6031624929093" y="114" width="67.52216245370892" height="11" fill="#e0a020"/>
+<text x="433.1253249466182" y="124" fill="#222">1.52x</text>
+<text x="242" y="147" text-anchor="end">grep: whole folder, count</text>
+<rect x="361.6031624929093" y="132" width="64.20667552588435" height="11" fill="#888"/>
+<text x="429.80983801879364" y="141" fill="#444">1.49x</text>
+<rect x="361.6031624929093" y="144" width="70.45922188386851" height="11" fill="#2e8b57"/>
+<text x="436.0623843767778" y="154" fill="#222">1.55x</text>
+<text x="242" y="177" text-anchor="end">tools: filter JSON, jq</text>
+<rect x="361.6031624929093" y="162" width="436.0213459837166" height="11" fill="#888"/>
+<text x="801.6245084766259" y="171" fill="#444">15.00x</text>
+<rect x="361.6031624929093" y="174" width="437.6234420784699" height="11" fill="#2e8b57"/>
+<text x="803.2266045713792" y="184" fill="#222">15.15x</text>
+<text x="242" y="207" text-anchor="end">tools: filter JSON, jaq</text>
+<rect x="361.6031624929093" y="192" width="465.3768175192113" height="11" fill="#888"/>
+<text x="830.9799800121206" y="201" fill="#444">18.00x</text>
+<rect x="361.6031624929093" y="204" width="410.4592968135713" height="11" fill="#e0a020"/>
+<text x="776.0624593064806" y="214" fill="#222">12.80x</text>
+<text x="242" y="237" text-anchor="end">tools: sum a column, gawk</text>
+<rect x="361.6031624929093" y="222" width="240.37148690052368" height="11" fill="#888"/>
+<text x="605.974649393433" y="231" fill="#444">4.45x</text>
+<rect x="361.6031624929093" y="234" width="475.89386093490145" height="11" fill="#2e8b57"/>
+<text x="841.4970234278107" y="244" fill="#222">19.21x</text>
+<text x="242" y="267" text-anchor="end">tools: sum a column, mawk</text>
+<rect x="361.6031624929093" y="252" width="181.12415966841877" height="11" fill="#888"/>
+<text x="546.7273221613281" y="261" fill="#444">3.08x</text>
+<rect x="361.6031624929093" y="264" width="353.7020794176211" height="11" fill="#2e8b57"/>
+<text x="719.3052419105304" y="274" fill="#222">9.00x</text>
+<text x="242" y="297" text-anchor="end">JSON: gsoc</text>
+<rect x="361.6031624929093" y="282" width="56.459027634341396" height="11" fill="#888"/>
+<text x="422.0621901272507" y="291" fill="#444">1.42x</text>
+<rect x="361.6031624929093" y="294" width="11.943575131301031" height="11" fill="#e0a020"/>
+<text x="377.5467376242103" y="304" fill="#222">1.08x</text>
+<text x="242" y="327" text-anchor="end">JSON: canada</text>
+<rect x="361.6031624929093" y="312" width="29.3554715354947" height="11" fill="#888"/>
+<text x="394.958634028404" y="321" fill="#444">1.20x</text>
+<rect x="361.6031624929093" y="324" width="52.5569712383367" height="11" fill="#2e8b57"/>
+<text x="418.160133731246" y="334" fill="#222">1.39x</text>
+<text x="242" y="357" text-anchor="end">JSON: citm_catalog</text>
+<rect x="361.6031624929093" y="342" width="30.691656208823133" height="11" fill="#888"/>
+<text x="396.2948187017324" y="351" fill="#444">1.21x</text>
+<rect x="345.35314805435615" y="354" width="16.250014438553137" height="11" fill="#c0392b"/>
+<text x="349.35314805435615" y="364" fill="#222">0.90x</text>
+<text x="242" y="387" text-anchor="end">zlib: level 1, +4.3%</text>
+<rect x="361.6031624929093" y="372" width="91.02079711257386" height="11" fill="#888"/>
+<text x="456.62395960548315" y="381" fill="#444">1.76x</text>
+<rect x="361.6031624929093" y="384" width="73.54773082386953" height="11" fill="#e0a020"/>
+<text x="439.1508933167788" y="394" fill="#222">1.58x</text>
+<text x="242" y="417" text-anchor="end">zlib: level 6, -1.1%</text>
+<rect x="361.6031624929093" y="402" width="51.8584481076839" height="11" fill="#888"/>
+<text x="417.4616106005932" y="411" fill="#444">1.38x</text>
+<rect x="361.6031624929093" y="414" width="50.8049481938009" height="11" fill="#e0a020"/>
+<text x="416.4081106867102" y="424" fill="#222">1.37x</text>
+<text x="242" y="447" text-anchor="end">zlib: level 9, -2.3%</text>
+<rect x="361.6031624929093" y="432" width="48.31963908306898" height="11" fill="#888"/>
+<text x="413.92280157597827" y="441" fill="#444">1.35x</text>
+<rect x="361.6031624929093" y="444" width="51.8584481076839" height="11" fill="#2e8b57"/>
+<text x="417.4616106005932" y="454" fill="#222">1.38x</text>
+<text x="242" y="477" text-anchor="end">zlib: decompress</text>
+<rect x="361.6031624929093" y="462" width="38.48395078259114" height="11" fill="#888"/>
+<text x="404.0871132755004" y="471" fill="#444">1.27x</text>
+<rect x="361.6031624929093" y="474" width="31.090358837013014" height="11" fill="#e0a020"/>
+<text x="396.6935213299223" y="484" fill="#222">1.21x</text>
+<text x="242" y="507" text-anchor="end">floats: map coordinates</text>
+<rect x="361.6031624929093" y="492" width="54.175169071097855" height="11" fill="#888"/>
+<text x="419.77833156400715" y="501" fill="#444">1.40x</text>
+<rect x="361.6031624929093" y="504" width="30.95756763024798" height="11" fill="#e0a020"/>
+<text x="396.56073012315727" y="514" fill="#222">1.21x</text>
+<text x="242" y="537" text-anchor="end">floats: long decimals</text>
+<rect x="361.6031624929093" y="522" width="74.66550282327682" height="11" fill="#888"/>
+<text x="440.2686653161861" y="531" fill="#444">1.59x</text>
+<rect x="361.6031624929093" y="534" width="115.50034318047835" height="11" fill="#2e8b57"/>
+<text x="481.10350567338764" y="544" fill="#222">2.05x</text>
+<text x="242" y="567" text-anchor="end">images: JPEG, libjpeg-turbo</text>
+<rect x="361.6031624929093" y="552" width="33.33121252180513" height="11" fill="#888"/>
+<text x="398.9343750147144" y="561" fill="#444">1.23x</text>
+<rect x="357.19614446075565" y="564" width="4.407018032153644" height="11" fill="#c0392b"/>
+<text x="361.19614446075565" y="574" fill="#222">0.97x</text>
+<text x="242" y="597" text-anchor="end">images: lossless WebP, libwebp</text>
+<rect x="361.6031624929093" y="582" width="47.12253818509885" height="11" fill="#888"/>
+<text x="412.72570067800814" y="591" fill="#444">1.34x</text>
+<rect x="361.6031624929093" y="594" width="54.519819924943704" height="11" fill="#2e8b57"/>
+<text x="420.122982417853" y="604" fill="#222">1.40x</text>
+<line x1="361.6031624929093" y1="66" x2="361.6031624929093" y2="610" stroke="#333"/>
+<text x="361.6031624929093" y="626" text-anchor="middle" fill="#333">1.0x</text>
+</svg>

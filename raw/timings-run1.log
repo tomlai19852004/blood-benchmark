@@ -1,0 +1,9 @@
+grep_50mb_log_regex: blood=20.891ms  ripgrep-14.1.0=54.973ms  load 8.79->8.79
+grep_source_code_words: blood=27.084ms  ripgrep-14.1.0=41.212ms  load 8.79->8.79
+grep_whole_folder_count: blood=17.524ms  ripgrep-14.1.0=28.348ms  load 8.79->8.79
+tools_filter_json: blood=24.923ms  jq-1.7=365.168ms  jaq-3.2.0=335.964ms  load 8.79->8.59
+tools_sum_column: blood=8.043ms  gawk=151.009ms  mawk=71.220ms  load 8.59->8.86
+json_gsoc: blood-pull-rel=84.299ms  blood-pull-thin=82.638ms  simdjson-od-reuse=88.985ms  simdjson-od=90.256ms  load 8.86->8.96
+json_canada: blood-pull-rel=42.575ms  blood-pull-thin=38.523ms  simdjson-od-reuse=58.794ms  simdjson-od=59.127ms  load 8.96->9.04
+json_citm_catalog: blood-pull-rel=25.886ms  blood-pull-thin=25.376ms  simdjson-od-reuse=23.572ms  simdjson-od=23.849ms  load 9.04->9.04
+zlib_level_1: blood=773.714ms  libdeflate=1217.953ms  load 9.04->8.69

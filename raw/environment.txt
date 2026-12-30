@@ -1,0 +1,40 @@
+date: 2026-12-30 19:16:59 HKT
+blood 0.0.28 (#de7e0ab5, store vintage #b6a0044a)
+bgrep 0.1.9
+bjq 0.1.2
+bawk 0.2.0
+ripgrep 14.1.0
+ripgrep 14.1.1
+jq-1.7
+jaq 3.2.0
+GNU Awk 5.2.1, API 3.2, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)
+mawk 1.3.4 20250131
+simdjson: v5.4.1 singleheader (sha256 verified)
+active=icelake builtin=haswell
+libdeflate: 1.27 source build
+fast_float: v9.0.1 dd25733fc73159330a883da357632ca517e17703
+Debian clang version 19.1.7 (3+b1)
+Debian clang version 19.1.7 (3+b1)
+Debian LLD 19.1.7 (compatible with GNU linkers)
+rustc 1.100.1 (20ddd0171 2026-11-25)
+wasm-opt version 120
+v24.24.0
+gzip 1.13
+libjpeg62-turbo:amd64 1:2.1.5-4
+libpng16-16t64:amd64 1.6.48-1+deb13u6
+libwebp7:amd64 1.5.0-0.1
+Python 3.13.5
+
+CPU(s):                                  8
+Model name:                              Intel(R) Xeon(R) Processor
+Thread(s) per core:                      1
+Core(s) per socket:                      8
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc pebs bts 
+Mem:            15Gi       2.7Gi       4.0Gi        29Mi       9.3Gi        12Gi
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+6.12.115+
+
+blood source commit: c3cd745a2c40dc82b1cc707afff402ad93d68f4f
+blood-benchmarks commit: 510e46f8465c8fdc10e6c19ef990510a5fadd637
+load during run2:
+ 19:08:27 up 12:19,  0 users,  load average: 0.26, 3.85, 4.70
