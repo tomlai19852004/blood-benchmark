@@ -1,0 +1,893 @@
+{
+ "linux_capped": {
+  "source": "raw/linux-capped-7runs.json",
+  "meta": {
+   "startedLocal": "Thu Dec 31 2026 14:57:22 GMT+0800 (Hong Kong Standard Time)",
+   "browser": "Chrome/157.0.8103.78",
+   "node": "v24.24.0",
+   "platform": "Linux 6.12.115+ x64",
+   "cpu": "Intel(R) Xeon(R) Processor",
+   "cpuCount": 8,
+   "memGB": 15.6,
+   "loadBefore": [
+    3.28,
+    3.98,
+    3.03
+   ],
+   "viewport": {
+    "width": 1100,
+    "height": 800,
+    "deviceScaleFactor": 1,
+    "mobile": false
+   },
+   "warmupMs": 2000,
+   "measureMs": 8000,
+   "runs": 7,
+   "headless": true,
+   "loadAfter": [
+    1.82,
+    2.85,
+    2.81
+   ],
+   "bloodVersion": "blood 0.0.28 (#de7e0ab5, store vintage #b6a0044a)",
+   "pyodide": "314.0.8"
+  },
+  "versions": {
+   "blood": {
+    "runs": 7,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "first_frame_ms": 95.5,
+    "fps": 60.00250532381311,
+    "frame_interval_median_ms": 16.699999999999818,
+    "frame_interval_p95_ms": 16.799999999999272,
+    "update_per_frame_median_ms": 0.10000000149011612,
+    "draw_submit_mean_ms": 0.0386694385176389,
+    "batch_update_ms": 0.0741666667163372,
+    "batch_update_runs_ms": [
+     0.07416666665424904,
+     0.075,
+     0.0741666667163372,
+     0.075,
+     0.0741666667163372,
+     0.0741666667163372,
+     0.07666666669150193
+    ],
+    "first_frame_runs_ms": [
+     122,
+     92.69999999552965,
+     93.80000000447035,
+     99.69999999552965,
+     91.60000000149012,
+     95.5,
+     101.70000000298023
+    ],
+    "fps_runs": [
+     60.00325696175575,
+     60.002505323813104,
+     60.00225008437816,
+     60.00225008437816,
+     60.003256961755746,
+     60.00250532381311,
+     60.00250532381311
+    ],
+    "download_bytes": 65129,
+    "download_gzip_bytes": 23896
+   },
+   "js": {
+    "runs": 7,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "first_frame_ms": 94.5,
+    "fps": 60.002505323813104,
+    "frame_interval_median_ms": 16.699999999999818,
+    "frame_interval_p95_ms": 16.700000000000728,
+    "update_per_frame_median_ms": 0.19999999552965164,
+    "draw_submit_mean_ms": 0.042499999965851507,
+    "batch_update_ms": 0.16666666666666666,
+    "batch_update_runs_ms": [
+     0.16666666666666666,
+     0.16666666666666666,
+     0.16666666666666666,
+     0.16666666666666666,
+     0.16750000001241763,
+     0.1716666666790843,
+     0.1683333333581686
+    ],
+    "first_frame_runs_ms": [
+     102,
+     92.80000000447035,
+     92.19999999552965,
+     89,
+     94.5,
+     98.5,
+     94.5
+    ],
+    "fps_runs": [
+     60.0025053238131,
+     60.003000150007495,
+     60.00175370470118,
+     60.003000150007495,
+     60.002505323813104,
+     60.002505323813104,
+     60.0025053238131
+    ],
+    "download_bytes": 26187,
+    "download_gzip_bytes": 9246
+   },
+   "python": {
+    "runs": 7,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "first_frame_ms": 1925.8999999985099,
+    "fps": 60.0025053238131,
+    "frame_interval_median_ms": 16.699999999999818,
+    "frame_interval_p95_ms": 16.700000000000728,
+    "update_per_frame_median_ms": 5,
+    "draw_submit_mean_ms": 0.03979166653007269,
+    "batch_update_ms": 4.055833333333325,
+    "batch_update_runs_ms": [
+     4.137500000000008,
+     3.8708333333333274,
+     3.9824999999999853,
+     4.100000000000008,
+     4.075833333333323,
+     3.9191666666666665,
+     4.055833333333325
+    ],
+    "first_frame_runs_ms": [
+     1865.8000000044703,
+     1925.8999999985099,
+     1918,
+     1954.6000000014901,
+     1962.9000000059605,
+     1850.8999999985099,
+     1989.5999999940395
+    ],
+    "fps_runs": [
+     60.0025053238131,
+     60.0025053238131,
+     60.00100210441928,
+     60.002505323813104,
+     60.002505323813104,
+     60.002505323813104,
+     60.0025053238131
+    ],
+    "download_bytes": 13558955,
+    "download_gzip_bytes": 6400751
+   }
+  },
+  "js_batch_over_blood_batch": 2.2471910097309773,
+  "python_batch_over_blood_batch": 54.685393221803224,
+  "python_batch_over_js_batch": 24.33499999999995
+ },
+ "linux_uncapped": {
+  "source": "raw/linux-uncapped-5runs.json",
+  "meta": {
+   "startedLocal": "Thu Dec 31 2026 14:44:08 GMT+0800 (Hong Kong Standard Time)",
+   "browser": "Chrome/157.0.8103.78",
+   "node": "v24.24.0",
+   "platform": "Linux 6.12.115+ x64",
+   "cpu": "Intel(R) Xeon(R) Processor",
+   "cpuCount": 8,
+   "memGB": 15.6,
+   "loadBefore": [
+    2.69,
+    2.42,
+    1.47
+   ],
+   "viewport": {
+    "width": 1100,
+    "height": 800,
+    "deviceScaleFactor": 1,
+    "mobile": false
+   },
+   "warmupMs": 2000,
+   "measureMs": 8000,
+   "runs": 5,
+   "headless": true,
+   "vsync": "disabled (--disable-gpu-vsync --disable-frame-rate-limit)",
+   "loadAfter": [
+    5.64,
+    4.14,
+    2.34
+   ],
+   "bloodVersion": "blood 0.0.28 (#de7e0ab5, store vintage #b6a0044a)",
+   "pyodide": "314.0.8"
+  },
+  "versions": {
+   "blood": {
+    "runs": 5,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "first_frame_ms": 105,
+    "fps": 148.17781337605126,
+    "frame_interval_median_ms": 6.600000000000364,
+    "frame_interval_p95_ms": 7.700000000000273,
+    "update_per_frame_median_ms": 0.10000000149011612,
+    "draw_submit_mean_ms": 0.030464135085228626,
+    "batch_update_ms": 0.07416666665424904,
+    "batch_update_runs_ms": [
+     0.075,
+     0.07416666665424904,
+     0.07416666665424904,
+     0.075,
+     0.07416666665424904
+    ],
+    "first_frame_runs_ms": [
+     124.29999999701977,
+     106.19999999552965,
+     103.89999999850988,
+     105,
+     103.40000000596046
+    ],
+    "fps_runs": [
+     141.6976200302655,
+     149.8562679665042,
+     148.17781337605126,
+     144.4183254976493,
+     149.11754412279387
+    ],
+    "download_bytes": 65129,
+    "download_gzip_bytes": 23896
+   },
+   "js": {
+    "runs": 5,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "first_frame_ms": 96.20000000298023,
+    "fps": 147.13419588724292,
+    "frame_interval_median_ms": 6.699999999999818,
+    "frame_interval_p95_ms": 7.800000000000182,
+    "update_per_frame_median_ms": 0.19999999552965164,
+    "draw_submit_mean_ms": 0.031993299785071684,
+    "batch_update_ms": 0.16750000001241763,
+    "batch_update_runs_ms": [
+     0.17083333333333334,
+     0.1683333333581686,
+     0.16666666666666666,
+     0.16750000001241763,
+     0.16750000001241763
+    ],
+    "first_frame_runs_ms": [
+     114.5,
+     96.20000000298023,
+     94,
+     95,
+     106.70000000298023
+    ],
+    "fps_runs": [
+     139.3575803024622,
+     143.40547366315343,
+     147.13419588724292,
+     148.3879839485955,
+     149.16788576715805
+    ],
+    "download_bytes": 26187,
+    "download_gzip_bytes": 9246
+   },
+   "python": {
+    "runs": 5,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "first_frame_ms": 1875.8000000044703,
+    "fps": 83.70975612807969,
+    "frame_interval_median_ms": 11.899999999999636,
+    "frame_interval_p95_ms": 13.900000000000546,
+    "update_per_frame_median_ms": 5.100000001490116,
+    "draw_submit_mean_ms": 0.03818466353444426,
+    "batch_update_ms": 4.1166666666666645,
+    "batch_update_runs_ms": [
+     4.291666666666671,
+     4.1166666666666645,
+     4.148333333333332,
+     4.090000000000001,
+     3.955000000000005
+    ],
+    "first_frame_runs_ms": [
+     2019.3999999985099,
+     1875.8000000044703,
+     2355.89999999851,
+     1863.6000000014901,
+     1865.7000000029802
+    ],
+    "fps_runs": [
+     82.92786651490324,
+     79.86380592344089,
+     83.70975612807969,
+     86.92715629377626,
+     86.9804638123725
+    ],
+    "download_bytes": 13558955,
+    "download_gzip_bytes": 6400751
+   }
+  },
+  "js_batch_over_blood_batch": 2.258426966837689,
+  "python_batch_over_blood_batch": 55.50561798682129,
+  "python_batch_over_js_batch": 24.577114426038655
+ },
+ "windows_capped": {
+  "source": "raw/windows-capped-7runs-console-log.txt",
+  "note": "parsed from console log; no JSON was written for this run",
+  "versions": {
+   "blood": {
+    "runs": 7,
+    "first_frame_ms": 68.5,
+    "fps": 32.0,
+    "frame_interval_median_ms": 31.1,
+    "update_per_frame_median_ms": 0.3,
+    "batch_update_ms": 0.0742,
+    "batch_update_runs_ms": [
+     0.0733,
+     0.0742,
+     0.0742,
+     0.075,
+     0.0742,
+     0.0742,
+     0.0742
+    ],
+    "first_frame_runs_ms": [
+     574.6,
+     69.5,
+     56.4,
+     76.3,
+     62.2,
+     68.5,
+     63.1
+    ],
+    "fps_runs": [
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0
+    ],
+    "download_bytes": 65129
+   },
+   "js": {
+    "runs": 7,
+    "first_frame_ms": 61.2,
+    "fps": 32.0,
+    "frame_interval_median_ms": 31.1,
+    "update_per_frame_median_ms": 0.5,
+    "batch_update_ms": 0.1375,
+    "batch_update_runs_ms": [
+     0.1442,
+     0.1367,
+     0.1425,
+     0.1375,
+     0.1375,
+     0.1367,
+     0.1375
+    ],
+    "first_frame_runs_ms": [
+     187.6,
+     63.8,
+     52.1,
+     56.6,
+     61.2,
+     50.0,
+     68.7
+    ],
+    "fps_runs": [
+     31.87,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0
+    ],
+    "download_bytes": 26187
+   },
+   "python": {
+    "runs": 7,
+    "first_frame_ms": 1561.6,
+    "fps": 32.0,
+    "frame_interval_median_ms": 31.1,
+    "update_per_frame_median_ms": 6.0,
+    "batch_update_ms": 4.5692,
+    "batch_update_runs_ms": [
+     4.4608,
+     4.5692,
+     4.48,
+     4.5175,
+     4.685,
+     4.5933,
+     4.6167
+    ],
+    "first_frame_runs_ms": [
+     1653.6,
+     1539.1,
+     1547.0,
+     2044.8,
+     1607.4,
+     1561.6,
+     1536.2
+    ],
+    "fps_runs": [
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0
+    ],
+    "download_bytes": 13558955
+   }
+  },
+  "js_batch_over_blood_batch": 1.853099730458221,
+  "python_batch_over_blood_batch": 61.57951482479785,
+  "python_batch_over_js_batch": 33.23054545454546
+ },
+ "windows_uncapped": {
+  "source": "raw/windows-uncapped-5runs.json",
+  "meta": {
+   "startedLocal": "Thu Dec 31 2026 16:08:08 GMT+0800 (Hong Kong Standard Time)",
+   "browser": "Chrome/159.0.8154.113",
+   "node": "v24.22.3",
+   "platform": "Windows_NT 10.0.26300 x64",
+   "cpu": "AMD Ryzen 5 6600H with Radeon Graphics         ",
+   "cpuCount": 12,
+   "memGB": 23.3,
+   "loadBefore": [
+    0,
+    0,
+    0
+   ],
+   "viewport": {
+    "width": 1100,
+    "height": 800,
+    "deviceScaleFactor": 1,
+    "mobile": false
+   },
+   "warmupMs": 2000,
+   "measureMs": 8000,
+   "runs": 5,
+   "headless": true,
+   "vsync": "disabled (--disable-gpu-vsync --disable-frame-rate-limit)",
+   "loadAfter": [
+    0,
+    0,
+    0
+   ],
+   "bloodVersion": "blood 0.0.28 (prebuilt scene.wasm; Blood CLI not installed on this PC)",
+   "pyodide": "314.0.8"
+  },
+  "versions": {
+   "blood": {
+    "runs": 5,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "first_frame_ms": 58.400000005960464,
+    "fps": 1287.6462809092498,
+    "frame_interval_median_ms": 0.7000000000002728,
+    "frame_interval_p95_ms": 1.1000000000003638,
+    "update_per_frame_median_ms": 0.19999998807907104,
+    "draw_submit_mean_ms": 0.22577988762734033,
+    "batch_update_ms": 0.07583333328366279,
+    "batch_update_runs_ms": [
+     0.075,
+     0.07833333313465118,
+     0.075,
+     0.07583333353201548,
+     0.07583333328366279
+    ],
+    "first_frame_runs_ms": [
+     454.5,
+     59.099999994039536,
+     58.400000005960464,
+     55.20000001788139,
+     58
+    ],
+    "fps_runs": [
+     1263.941911819747,
+     1350.8791633908627,
+     1282.2848301849124,
+     1316.906331136409,
+     1287.6462809092498
+    ],
+    "download_bytes": 65129,
+    "download_gzip_bytes": 23896
+   },
+   "js": {
+    "runs": 5,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "first_frame_ms": 55.400000005960464,
+    "fps": 1299.096671158357,
+    "frame_interval_median_ms": 0.5999999999994543,
+    "frame_interval_p95_ms": 1.7000000000002728,
+    "update_per_frame_median_ms": 0.20000001788139343,
+    "draw_submit_mean_ms": 0.3160184384405493,
+    "batch_update_ms": 0.14083333338300388,
+    "batch_update_runs_ms": [
+     0.14333333323399225,
+     0.15166666656732558,
+     0.14083333338300388,
+     0.1383333332836628,
+     0.1391666665673256
+    ],
+    "first_frame_runs_ms": [
+     265.90000000596046,
+     57.099999994039536,
+     55.20000001788139,
+     54.900000005960464,
+     55.400000005960464
+    ],
+    "fps_runs": [
+     1299.096671158357,
+     1147.2545030144922,
+     1175.4652961429072,
+     1362.2472526787162,
+     1369.8801043005253
+    ],
+    "download_bytes": 26187,
+    "download_gzip_bytes": 9246
+   },
+   "python": {
+    "runs": 5,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "first_frame_ms": 1634.7999999821186,
+    "fps": 177.51627128383865,
+    "frame_interval_median_ms": 5.700000000000728,
+    "frame_interval_p95_ms": 6.899999999999636,
+    "update_per_frame_median_ms": 5.5999999940395355,
+    "draw_submit_mean_ms": 0.025017717833387184,
+    "batch_update_ms": 4.6825000000000125,
+    "batch_update_runs_ms": [
+     4.7924999999999915,
+     4.6825000000000125,
+     4.61083333333332,
+     4.658333333333328,
+     4.8641666666666685
+    ],
+    "first_frame_runs_ms": [
+     1634.7999999821186,
+     1825.5999999940395,
+     1638.300000011921,
+     1579.4000000059605,
+     1576.7000000178814
+    ],
+    "fps_runs": [
+     177.51627128383865,
+     172.2089518640337,
+     178.61823628533983,
+     178.6672322798787,
+     176.2522031525394
+    ],
+    "download_bytes": 13558955,
+    "download_gzip_bytes": 6400751
+   }
+  },
+  "js_batch_over_blood_batch": 1.857142859014275,
+  "python_batch_over_blood_batch": 61.74725278769713,
+  "python_batch_over_js_batch": 33.24852069833283
+ },
+ "mac_capped": {
+  "source": "raw/mac-capped-7runs.json",
+  "meta": {
+   "startedLocal": "Thu Dec 31 2026 16:25:35 GMT+0800 (Hong Kong Standard Time)",
+   "browser": "Chrome/159.0.8154.113",
+   "node": "v24.22.3",
+   "platform": "Darwin 27.3.0 arm64",
+   "cpu": "Apple M2 Pro",
+   "cpuCount": 12,
+   "memGB": 16,
+   "loadBefore": [
+    5.34375,
+    6.3291015625,
+    5.50390625
+   ],
+   "viewport": {
+    "width": 1100,
+    "height": 800,
+    "deviceScaleFactor": 1,
+    "mobile": false
+   },
+   "warmupMs": 2000,
+   "measureMs": 8000,
+   "runs": 7,
+   "headless": true,
+   "loadAfter": [
+    8.5458984375,
+    7.16357421875,
+    6.03173828125
+   ],
+   "bloodVersion": "blood 0.0.28 (prebuilt scene.wasm)",
+   "pyodide": "314.0.8"
+  },
+  "versions": {
+   "blood": {
+    "runs": 7,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Pro, Unspecified Version)",
+    "first_frame_ms": 43.100000001490116,
+    "fps": 59.75224070902659,
+    "frame_interval_median_ms": 16.699999999999818,
+    "frame_interval_p95_ms": 16.700000000000728,
+    "update_per_frame_median_ms": 0.19999999925494194,
+    "draw_submit_mean_ms": 0.07557411282663555,
+    "batch_update_ms": 0.06499999997516473,
+    "batch_update_runs_ms": [
+     0.07166666664804021,
+     0.06499999997516473,
+     0.0658333333209157,
+     0.06416666666045785,
+     0.0591666666790843,
+     0.06750000001241764,
+     0.06333333334575096
+    ],
+    "first_frame_runs_ms": [
+     89.40000000223517,
+     41.900000002235174,
+     43.600000001490116,
+     43.100000001490116,
+     36.20000000298023,
+     35.099999997764826,
+     54.69999999925494
+    ],
+    "fps_runs": [
+     59.752240709026594,
+     59.877239133157964,
+     59.75224070902659,
+     59.75197294250281,
+     59.75197294250282,
+     59.87648908318824,
+     59.75197294250282
+    ],
+    "download_bytes": 65129,
+    "download_gzip_bytes": 23896
+   },
+   "js": {
+    "runs": 7,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Pro, Unspecified Version)",
+    "first_frame_ms": 36.399999998509884,
+    "fps": 59.75197294250282,
+    "frame_interval_median_ms": 16.699999999999818,
+    "frame_interval_p95_ms": 16.700000000000728,
+    "update_per_frame_median_ms": 0.19999999925494194,
+    "draw_submit_mean_ms": 0.08162839251078494,
+    "batch_update_ms": 0.06916666667287548,
+    "batch_update_runs_ms": [
+     0.06833333332712452,
+     0.06583333335195979,
+     0.07833333335195979,
+     0.06916666667287548,
+     0.06916666667287548,
+     0.0716666666790843,
+     0.06749999998137354
+    ],
+    "first_frame_runs_ms": [
+     36.399999998509884,
+     32.599999997764826,
+     35.399999998509884,
+     40.30000000074506,
+     32.600000001490116,
+     37.5,
+     45.600000001490116
+    ],
+    "fps_runs": [
+     59.62670675184768,
+     59.75197294250282,
+     59.75298764938247,
+     59.75272144208245,
+     59.625959840162345,
+     59.75197294250282,
+     59.751972942502825
+    ],
+    "download_bytes": 26187,
+    "download_gzip_bytes": 9246
+   },
+   "python": {
+    "runs": 7,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Pro, Unspecified Version)",
+    "first_frame_ms": 1117.6000000014901,
+    "fps": 59.75224070902659,
+    "frame_interval_median_ms": 16.699999999999818,
+    "frame_interval_p95_ms": 16.799999999999272,
+    "update_per_frame_median_ms": 5.600000001490116,
+    "draw_submit_mean_ms": 0.026722338221702793,
+    "batch_update_ms": 3.508333333333328,
+    "batch_update_runs_ms": [
+     3.537500000000001,
+     3.519999999999997,
+     3.508333333333328,
+     3.4758333333333296,
+     3.5041666666666713,
+     3.528333333333341,
+     3.5016666666666625
+    ],
+    "first_frame_runs_ms": [
+     1108.300000000745,
+     1143.199999999255,
+     1110.199999999255,
+     1130.199999999255,
+     1130,
+     1063.699999999255,
+     1117.6000000014901
+    ],
+    "fps_runs": [
+     59.75197294250281,
+     59.75224070902659,
+     59.75197294250282,
+     59.75272144208245,
+     59.75122446167529,
+     59.877239133157964,
+     59.75272144208245
+    ],
+    "download_bytes": 13558955,
+    "download_gzip_bytes": 6400751
+   }
+  },
+  "js_batch_over_blood_batch": 1.0641025646046578,
+  "python_batch_over_blood_batch": 53.97435899498147,
+  "python_batch_over_js_batch": 50.72289156171179
+ },
+ "mac_uncapped": {
+  "source": "raw/mac-uncapped-5runs.json",
+  "meta": {
+   "startedLocal": "Thu Dec 31 2026 16:30:00 GMT+0800 (Hong Kong Standard Time)",
+   "browser": "Chrome/159.0.8154.113",
+   "node": "v24.22.3",
+   "platform": "Darwin 27.3.0 arm64",
+   "cpu": "Apple M2 Pro",
+   "cpuCount": 12,
+   "memGB": 16,
+   "loadBefore": [
+    11.32177734375,
+    7.82666015625,
+    6.28125
+   ],
+   "viewport": {
+    "width": 1100,
+    "height": 800,
+    "deviceScaleFactor": 1,
+    "mobile": false
+   },
+   "warmupMs": 2000,
+   "measureMs": 8000,
+   "runs": 5,
+   "headless": true,
+   "vsync": "disabled (--disable-gpu-vsync --disable-frame-rate-limit)",
+   "loadAfter": [
+    7.3955078125,
+    7.55810546875,
+    6.4755859375
+   ],
+   "bloodVersion": "blood 0.0.28 (prebuilt scene.wasm)",
+   "pyodide": "314.0.8"
+  },
+  "versions": {
+   "blood": {
+    "runs": 5,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Pro, Unspecified Version)",
+    "first_frame_ms": 51.30000000074506,
+    "fps": 818.3318331833183,
+    "frame_interval_median_ms": 2.199999999999818,
+    "frame_interval_p95_ms": 2.5,
+    "update_per_frame_median_ms": 0.09999999776482582,
+    "draw_submit_mean_ms": 1.0962656871633754,
+    "batch_update_ms": 0.05750000001862645,
+    "batch_update_runs_ms": [
+     0.057499999987582366,
+     0.0591666666790843,
+     0.05666666667287548,
+     0.05750000001862645,
+     0.05750000001862645
+    ],
+    "first_frame_runs_ms": [
+     91.80000000074506,
+     45.19999999925494,
+     57.19999999925494,
+     37.600000001490116,
+     51.30000000074506
+    ],
+    "fps_runs": [
+     821.2928707129288,
+     815.0231221097363,
+     822.1094979884555,
+     816.3902877922598,
+     818.3318331833183
+    ],
+    "download_bytes": 65129,
+    "download_gzip_bytes": 23896
+   },
+   "js": {
+    "runs": 5,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Pro, Unspecified Version)",
+    "first_frame_ms": 43.099999997764826,
+    "fps": 819.1966797094747,
+    "frame_interval_median_ms": 2.100000000000364,
+    "frame_interval_p95_ms": 2.400000000001455,
+    "update_per_frame_median_ms": 0.09999999776482582,
+    "draw_submit_mean_ms": 1.0888041488688764,
+    "batch_update_ms": 0.06666666666666667,
+    "batch_update_runs_ms": [
+     0.06666666666666667,
+     0.06666666666666667,
+     0.06833333332712452,
+     0.06666666666666667,
+     0.06750000001241764
+    ],
+    "first_frame_runs_ms": [
+     39.70000000298023,
+     43.099999997764826,
+     40.30000000074506,
+     48.19999999925494,
+     51.80000000074506
+    ],
+    "fps_runs": [
+     821.8561751693454,
+     819.1966797094747,
+     819.180444644397,
+     820.1044973875653,
+     812.5570177082943
+    ],
+    "download_bytes": 26187,
+    "download_gzip_bytes": 9246
+   },
+   "python": {
+    "runs": 5,
+    "errors": 0,
+    "all_ready": true,
+    "gl_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Pro, Unspecified Version)",
+    "first_frame_ms": 1113.5,
+    "fps": 241.4607626260733,
+    "frame_interval_median_ms": 4.199999999999818,
+    "frame_interval_p95_ms": 5,
+    "update_per_frame_median_ms": 4.100000001490116,
+    "draw_submit_mean_ms": 0.012997903591666207,
+    "batch_update_ms": 3.5191666666666657,
+    "batch_update_runs_ms": [
+     3.5224999999999915,
+     3.5641666666666647,
+     3.5191666666666657,
+     3.4558333333333318,
+     3.448333333333335
+    ],
+    "first_frame_runs_ms": [
+     1122.699999999255,
+     1107.300000000745,
+     1140,
+     1087.7000000029802,
+     1113.5
+    ],
+    "fps_runs": [
+     238.36010249359416,
+     238.63124718595228,
+     241.4607626260733,
+     244.08237780250835,
+     244.61582690649104
+    ],
+    "download_bytes": 13558955,
+    "download_gzip_bytes": 6400751
+   }
+  },
+  "js_batch_over_blood_batch": 1.1594202894794918,
+  "python_batch_over_blood_batch": 61.20289853089866,
+  "python_batch_over_js_batch": 52.78749999999999
+ }
+}

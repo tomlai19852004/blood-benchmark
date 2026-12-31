@@ -1,0 +1,35 @@
+[
+ {
+  "pair": "js vs blood",
+  "countA": 3400,
+  "countB": 3400,
+  "burstsA": 1,
+  "burstsB": 1,
+  "yawA": 2.5499999999999847,
+  "yawB": 2.5500121116638184,
+  "particleMaxAbsDiff": 0.00012874603271484375,
+  "modelMaxAbsDiff": 0.000010013580322265625
+ },
+ {
+  "pair": "js vs python",
+  "countA": 3400,
+  "countB": 3400,
+  "burstsA": 1,
+  "burstsB": 1,
+  "yawA": 2.5499999999999847,
+  "yawB": 2.5499999999999847,
+  "particleMaxAbsDiff": 0,
+  "modelMaxAbsDiff": 0
+ },
+ {
+  "pair": "blood vs python",
+  "countA": 3400,
+  "countB": 3400,
+  "burstsA": 1,
+  "burstsB": 1,
+  "yawA": 2.5500121116638184,
+  "yawB": 2.5499999999999847,
+  "particleMaxAbsDiff": 0.00012874603271484375,
+  "modelMaxAbsDiff": 0.000010013580322265625
+ }
+]

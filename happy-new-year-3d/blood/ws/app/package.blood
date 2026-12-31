@@ -1,0 +1,9 @@
+Package {
+    name: "app"
+    src: "."
+    entry: "app.main"
+    ffi: Ffi {
+        symbols: ["*"]
+        common: Link { ld_flags: ["--allow-undefined"] }
+    }
+}

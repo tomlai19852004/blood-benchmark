@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="300" fill="white"/>
+<text x="320.0" y="24" text-anchor="middle" font-size="16">Time to first rendered frame (median of runs)</text>
+<rect x="111.3" y="240.9" width="100.8" height="9.1" fill="#c0392b"/>
+<text x="161.7" y="234.9" text-anchor="middle" font-size="13">95.5</text>
+<text x="161.7" y="270" text-anchor="middle" font-size="13">Blood</text>
+<rect x="294.6" y="241.0" width="100.8" height="9.0" fill="#e0b020"/>
+<text x="345.0" y="235.0" text-anchor="middle" font-size="13">94.5</text>
+<text x="345.0" y="270" text-anchor="middle" font-size="13">JavaScript</text>
+<rect x="477.9" y="67.4" width="100.8" height="182.6" fill="#3b6fb6"/>
+<text x="528.3" y="61.4" text-anchor="middle" font-size="13">1925.9</text>
+<text x="528.3" y="270" text-anchor="middle" font-size="13">Python (Pyodide)</text>
+<line x1="70" y1="250" x2="620" y2="250" stroke="#333"/>
+<text x="70" y="292" font-size="12" fill="#444">milliseconds</text>
+</svg>

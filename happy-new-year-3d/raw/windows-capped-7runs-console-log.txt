@@ -1,0 +1,75 @@
+---
+pid: 6656
+cwd: "C:\\Users\\tech-"
+command: "cd C:\\Users\\tech-\\2026-12-31-happy-new-year-3d\n$env:CHROME = \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"\nnode scripts/measure.mjs 7\n"
+title: "Run the 60 Hz 3D comparison on Windows"
+status: failed   
+started_at: 2026-12-31T07:48:54.690Z
+running_for_ms: 271567   
+---
+run 1 blood: first 574.6 ms, fps 32.00, frame 31.10 ms, update/frame 0.300 ms, batch update 0.0733 ms, bytes 65129
+run 1 js: first 187.6 ms, fps 31.87, frame 31.20 ms, update/frame 0.400 ms, batch update 0.1442 ms, bytes 26187
+run 1 python: first 1653.6 ms, fps 32.00, frame 31.10 ms, update/frame 5.900 ms, batch update 4.4608 ms, bytes 13558955
+run 2 js: first 63.8 ms, fps 32.00, frame 31.10 ms, update/frame 0.500 ms, batch update 0.1367 ms, bytes 26187
+run 2 python: first 1539.1 ms, fps 32.00, frame 31.10 ms, update/frame 6.000 ms, batch update 4.5692 ms, bytes 13558955
+run 2 blood: first 69.5 ms, fps 32.00, frame 31.10 ms, update/frame 0.300 ms, batch update 0.0742 ms, bytes 65129
+run 3 python: first 1547.0 ms, fps 32.00, frame 31.10 ms, update/frame 5.800 ms, batch update 4.4800 ms, bytes 13558955
+run 3 blood: first 56.4 ms, fps 32.00, frame 31.10 ms, update/frame 0.300 ms, batch update 0.0742 ms, bytes 65129
+run 3 js: first 52.1 ms, fps 32.00, frame 31.10 ms, update/frame 0.400 ms, batch update 0.1425 ms, bytes 26187
+run 4 blood: first 76.3 ms, fps 32.00, frame 31.10 ms, update/frame 0.300 ms, batch update 0.0750 ms, bytes 65129
+run 4 js: first 56.6 ms, fps 32.00, frame 31.10 ms, update/frame 0.500 ms, batch update 0.1375 ms, bytes 26187
+run 4 python: first 2044.8 ms, fps 32.00, frame 31.10 ms, update/frame 6.100 ms, batch update 4.5175 ms, bytes 13558955
+run 5 js: first 61.2 ms, fps 32.00, frame 31.10 ms, update/frame 0.500 ms, batch update 0.1375 ms, bytes 26187
+run 5 python: first 1607.4 ms, fps 32.00, frame 31.10 ms, update/frame 5.900 ms, batch update 4.6850 ms, bytes 13558955
+run 5 blood: first 62.2 ms, fps 32.00, frame 31.10 ms, update/frame 0.200 ms, batch update 0.0742 ms, bytes 65129
+run 6 python: first 1561.6 ms, fps 32.00, frame 31.10 ms, update/frame 6.100 ms, batch update 4.5933 ms, bytes 13558955
+run 6 blood: first 68.5 ms, fps 32.00, frame 31.10 ms, update/frame 0.300 ms, batch update 0.0742 ms, bytes 65129
+run 6 js: first 50.0 ms, fps 32.00, frame 31.10 ms, update/frame 0.500 ms, batch update 0.1367 ms, bytes 26187
+run 7 blood: first 63.1 ms, fps 32.00, frame 31.10 ms, update/frame 0.200 ms, batch update 0.0742 ms, bytes 65129
+run 7 js: first 68.7 ms, fps 32.00, frame 31.10 ms, update/frame 0.500 ms, batch update 0.1375 ms, bytes 26187
+run 7 python: first 1536.2 ms, fps 32.00, frame 31.10 ms, update/frame 6.100 ms, batch update 4.6167 ms, bytes 13558955
+The system cannot find the path specified.
+node:internal/errors:986
+  const err = new Error(message);
+              ^
+
+Error: Command failed: /home/box/.local/blood-0.0.28/blood --version
+The system cannot find the path specified.
+
+    at genericNodeError (node:internal/errors:986:15)
+    at wrappedFn (node:internal/errors:540:14)
+    at checkExecSyncError (node:child_process:943:11)
+    at execSync (node:child_process:1015:15)
+    at file:///C:/Users/tech-/2026-12-31-happy-new-year-3d/scripts/measure.mjs:148:21
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  status: 1,
+  signal: null,
+  output: [
+    null,
+    Buffer(0) [Uint8Array] [],
+    Buffer(44) [Uint8Array] [
+       84, 104, 101,  32, 115, 121, 115, 116, 101,
+      109,  32,  99,  97, 110, 110, 111, 116,  32,
+      102, 105, 110, 100,  32, 116, 104, 101,  32,
+      112,  97, 116, 104,  32, 115, 112, 101,  99,
+      105, 102, 105, 101, 100,  46,  13,  10
+    ]
+  ],
+  pid: 7708,
+  stdout: Buffer(0) [Uint8Array] [],
+  stderr: Buffer(44) [Uint8Array] [
+     84, 104, 101,  32, 115, 121, 115, 116, 101,
+    109,  32,  99,  97, 110, 110, 111, 116,  32,
+    102, 105, 110, 100,  32, 116, 104, 101,  32,
+    112,  97, 116, 104,  32, 115, 112, 101,  99,
+    105, 102, 105, 101, 100,  46,  13,  10
+  ]
+}
+
+Node.js v24.22.3
+
+---
+exit_code: 1
+elapsed_ms: 271567
+ended_at: 2026-12-31T07:53:26.258Z
+---

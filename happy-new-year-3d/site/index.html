@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy New Year 3D: Blood vs JavaScript vs Python</title>
+<link rel="stylesheet" href="shared/page.css">
+<style>li { margin: 8px 0; font-size: 16px; } code { background: #1c1c28; padding: 1px 5px; border-radius: 3px; }</style>
+</head>
+<body>
+<main>
+<h1>Happy New Year 3D: Blood vs JavaScript vs Python</h1>
+<p class="hint">The same interactive 3D scene, built three ways. Open each version in its own tab.</p>
+<ul>
+<li><a href="blood/index.html">Blood</a>: scene logic in Blood 0.0.28 compiled to WebAssembly, drawn with WebGL2 through a small JavaScript loader.</li>
+<li><a href="js/index.html">JavaScript</a>: scene logic in browser JavaScript. Node.js only serves the files; the scene runs in the browser.</li>
+<li><a href="python/index.html">Python</a>: scene logic in Python running in the browser through Pyodide (CPython compiled to WebAssembly).</li>
+</ul>
+<p><b>Controls</b></p>
+<ul>
+<li>Drag on the canvas to rotate the 3D text. When you let go, it keeps turning slowly on its own.</li>
+<li>Click or tap (press and release without moving) to launch a firework at that spot.</li>
+</ul>
+<p class="hint">The overlay at the top left shows frames per second, frame time, scene-update time and draw-submit time, as medians over the last 60 frames. All three pages use the same letter geometry, shaders, particle counts (3,000 background particles, 400 per firework), controls and 960 x 600 canvas, and all three draw through the browser's WebGL2.</p>
+</main>
+</body>
+</html>

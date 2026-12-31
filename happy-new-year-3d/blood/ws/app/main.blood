@@ -1,0 +1,336 @@
+/// Interactive 3D "Happy New Year" scene logic, compiled to wasm32-unknown-unknown.
+/// Same algorithm as site/js/scene.js and site/python/scene.py.
+/// The host (site/blood/blood.js) reads the model matrix and particle buffer
+/// straight from wasm memory and draws them with the shared WebGL2 renderer.
+namespace app
+
+extern service Host {
+    /// Called once per buffer so the host learns where the buffers live in wasm memory.
+    fn register_buffers(model: [f32], out: [f32]) = "register_buffers"
+    /// Milliseconds on the host clock (performance.now()).
+    fn host_now_ms() -> f64 = "host_now_ms"
+}
+
+const AMBIENT: u64 = 3000u64
+const BURST: u64 = 400u64
+const MAX_FW: u64 = 12u64
+const FWN: u64 = 4800u64
+const MAXP: u64 = 7800u64
+const PF: u64 = 8u64
+
+pub struct Scene {
+    pub rng: u32
+    pub ax: Vec<f32>
+    pub ay: Vec<f32>
+    pub az: Vec<f32>
+    pub aph: Vec<f32>
+    pub asp: Vec<f32>
+    pub asz: Vec<f32>
+    pub ahue: Vec<f32>
+    pub fx: Vec<f32>
+    pub fy: Vec<f32>
+    pub fz: Vec<f32>
+    pub fvx: Vec<f32>
+    pub fvy: Vec<f32>
+    pub fvz: Vec<f32>
+    pub flife: Vec<f32>
+    pub fmax: Vec<f32>
+    pub fcr: Vec<f32>
+    pub fcg: Vec<f32>
+    pub fcb: Vec<f32>
+    pub slot_life: Vec<f32>
+    pub next_slot: u64
+    pub bursts: u32
+    pub yaw: f32
+    pub pitch: f32
+    pub dragging: bool
+    pub moved: f32
+    pub last_x: f32
+    pub last_y: f32
+    pub time: f32
+    pub model: Vec<f32>
+    pub out: Vec<f32>
+    pub count: u32
+}
+
+pub fn zeros(n: u64) -> Vec<f32> {
+    let v: Vec<f32> = Vec.with_capacity<f32>(n)
+    for _i in 0u64..n {
+        v.push(0.0)
+    }
+    v
+}
+
+pub fn Scene.rand(mut s: Scene) -> f32 {
+    let x0: u32 = s.rng
+    let x1: u32 = x0 ^ (x0 << 13u32)
+    let x2: u32 = x1 ^ (x1 >> 17u32)
+    let x3: u32 = x2 ^ (x2 << 5u32)
+    s.rng = x3
+    (x3 >> 8u32).to_f32() / 16777216.0
+}
+
+pub fn Scene.new() -> Scene {
+    let s: Scene = Scene {
+        rng: 2463534242u32,
+        ax: zeros(AMBIENT), ay: zeros(AMBIENT), az: zeros(AMBIENT),
+        aph: zeros(AMBIENT), asp: zeros(AMBIENT), asz: zeros(AMBIENT), ahue: zeros(AMBIENT),
+        fx: zeros(FWN), fy: zeros(FWN), fz: zeros(FWN),
+        fvx: zeros(FWN), fvy: zeros(FWN), fvz: zeros(FWN),
+        flife: zeros(FWN), fmax: zeros(FWN),
+        fcr: zeros(FWN), fcg: zeros(FWN), fcb: zeros(FWN),
+        slot_life: zeros(MAX_FW),
+        next_slot: 0u64,
+        bursts: 0u32,
+        yaw: 0.0,
+        pitch: 0.0,
+        dragging: false,
+        moved: 0.0,
+        last_x: 0.0,
+        last_y: 0.0,
+        time: 0.0,
+        model: zeros(16u64),
+        out: zeros(MAXP * PF),
+        count: 0u32,
+    }
+    for i in 0u64..AMBIENT {
+        s.ax[i] = (s.rand() * 2.0 - 1.0) * 11.0
+        s.ay[i] = (s.rand() * 2.0 - 1.0) * 6.5
+        s.az[i] = (s.rand() * 2.0 - 1.0) * 6.0 - 1.0
+        s.aph[i] = s.rand() * 6.2831855
+        s.asp[i] = 0.25 + s.rand() * 0.6
+        s.asz[i] = 0.05 + s.rand() * 0.08
+        s.ahue[i] = s.rand()
+    }
+    s
+}
+
+pub fn Scene.pointer_down(mut s: Scene, x: f32, y: f32) {
+    s.dragging = true
+    s.moved = 0.0
+    s.last_x = x
+    s.last_y = y
+}
+
+pub fn Scene.pointer_move(mut s: Scene, x: f32, y: f32) {
+    if !s.dragging {
+        return
+    }
+    let dx: f32 = x - s.last_x
+    let dy: f32 = y - s.last_y
+    s.yaw = s.yaw + dx * 0.008
+    s.pitch = s.pitch + dy * 0.008
+    if s.pitch > 1.2 {
+        s.pitch = 1.2
+    }
+    if s.pitch < 0.0 - 1.2 {
+        s.pitch = 0.0 - 1.2
+    }
+    s.moved = s.moved + std.f32.abs(dx) + std.f32.abs(dy)
+    s.last_x = x
+    s.last_y = y
+}
+
+pub fn Scene.pointer_up(mut s: Scene, x: f32, y: f32) {
+    if !s.dragging {
+        return
+    }
+    s.dragging = false
+    if s.moved < 5.0 {
+        s.burst(x, y)
+    }
+}
+
+pub fn Scene.burst(mut s: Scene, x: f32, y: f32) {
+    let half_h: f32 = std.f32.tan(3.14159265 / 8.0) * 17.0
+    let wx: f32 = (x / 960.0 - 0.5) * 2.0 * half_h * (960.0 / 600.0)
+    let wy: f32 = (0.5 - y / 600.0) * 2.0 * half_h
+    let wz: f32 = 2.2
+    let slot: u64 = s.next_slot
+    s.next_slot = (s.next_slot + 1u64) % MAX_FW
+    s.slot_life[slot] = 2.6
+    s.bursts = s.bursts + 1u32
+    let cr: f32 = 0.55 + 0.45 * s.rand()
+    let cg: f32 = 0.35 + 0.6 * s.rand()
+    let cb: f32 = 0.25 + 0.75 * s.rand()
+    for k in 0u64..BURST {
+        let i: u64 = slot * BURST + k
+        let u: f32 = s.rand() * 2.0 - 1.0
+        let th: f32 = s.rand() * 6.2831855
+        let sp: f32 = 1.6 + s.rand() * 3.2
+        let r: f32 = std.f32.sqrt(1.0 - u * u)
+        s.fx[i] = wx
+        s.fy[i] = wy
+        s.fz[i] = wz
+        s.fvx[i] = r * std.f32.cos(th) * sp
+        s.fvy[i] = r * std.f32.sin(th) * sp
+        s.fvz[i] = u * sp
+        s.fmax[i] = 1.6 + s.rand() * 1.0
+        s.flife[i] = s.fmax[i]
+        s.fcr[i] = cr
+        s.fcg[i] = cg
+        s.fcb[i] = cb
+    }
+}
+
+pub fn Scene.update(mut s: Scene, dt0: f32) -> u32 {
+    let dt1: f32 = if dt0 > 0.05 { 0.05 } else { dt0 }
+    let dt: f32 = if dt1 < 0.0 { 0.0 } else { dt1 }
+    s.time = s.time + dt
+    if !s.dragging {
+        s.yaw = s.yaw + 0.3 * dt
+    }
+    let t: f32 = s.time
+
+    let cy: f32 = std.f32.cos(s.yaw)
+    let sy: f32 = std.f32.sin(s.yaw)
+    let cx: f32 = std.f32.cos(s.pitch)
+    let sx: f32 = std.f32.sin(s.pitch)
+    s.model[0] = cy
+    s.model[1] = 0.0
+    s.model[2] = 0.0 - sy
+    s.model[3] = 0.0
+    s.model[4] = sy * sx
+    s.model[5] = cx
+    s.model[6] = cy * sx
+    s.model[7] = 0.0
+    s.model[8] = sy * cx
+    s.model[9] = 0.0 - sx
+    s.model[10] = cy * cx
+    s.model[11] = 0.0
+    s.model[12] = 0.0
+    s.model[13] = 0.0
+    s.model[14] = 0.0
+    s.model[15] = 1.0
+
+    let n: u64 = 0u64
+    for i in 0u64..AMBIENT {
+        let y: f32 = s.ay[i] + s.asp[i] * dt
+        if y > 6.5 {
+            y = y - 13.0
+        }
+        s.ay[i] = y
+        let x: f32 = s.ax[i] + std.f32.sin(t * 0.7 + s.aph[i]) * 0.25 * dt
+        s.ax[i] = x
+        let tw: f32 = 0.55 + 0.45 * std.f32.sin(t * 3.0 + s.aph[i] * 2.0)
+        let h: f32 = s.ahue[i]
+        let j: u64 = n * PF
+        s.out[j] = x
+        s.out[j + 1u64] = y
+        s.out[j + 2u64] = s.az[i]
+        s.out[j + 3u64] = s.asz[i]
+        s.out[j + 4u64] = 1.0
+        s.out[j + 5u64] = 0.8 + 0.2 * h
+        s.out[j + 6u64] = 0.45 + 0.5 * h
+        s.out[j + 7u64] = tw
+        n = n + 1u64
+    }
+    for sl in 0u64..MAX_FW {
+        if s.slot_life[sl] <= 0.0 {
+            continue
+        }
+        s.slot_life[sl] = s.slot_life[sl] - dt
+        for k in 0u64..BURST {
+            let i: u64 = sl * BURST + k
+            if s.flife[i] <= 0.0 {
+                continue
+            }
+            s.flife[i] = s.flife[i] - dt
+            s.fvy[i] = s.fvy[i] - 2.4 * dt
+            let drag: f32 = 1.0 - 0.6 * dt
+            s.fvx[i] = s.fvx[i] * drag
+            s.fvy[i] = s.fvy[i] * drag
+            s.fvz[i] = s.fvz[i] * drag
+            s.fx[i] = s.fx[i] + s.fvx[i] * dt
+            s.fy[i] = s.fy[i] + s.fvy[i] * dt
+            s.fz[i] = s.fz[i] + s.fvz[i] * dt
+            if s.flife[i] <= 0.0 {
+                continue
+            }
+            let a: f32 = s.flife[i] / s.fmax[i]
+            let j: u64 = n * PF
+            s.out[j] = s.fx[i]
+            s.out[j + 1u64] = s.fy[i]
+            s.out[j + 2u64] = s.fz[i]
+            s.out[j + 3u64] = 0.12 + 0.1 * a
+            s.out[j + 4u64] = s.fcr[i]
+            s.out[j + 5u64] = s.fcg[i]
+            s.out[j + 6u64] = s.fcb[i]
+            s.out[j + 7u64] = a
+            n = n + 1u64
+        }
+    }
+    s.count = n.to_u32()
+    s.count
+}
+
+pub fn main() -> u8 { 0u8 }
+
+@export("scene_new") pub fn scene_new() -> u64 {
+    match std.hot.try_box_new(Scene.new()) {
+        .Ok(h) => h,
+        .Err(_) => 0u64,
+    }
+}
+
+@export("scene_register") pub fn scene_register(h: u64) -> u32 {
+    provide { Host } {
+        match std.hot.try_with_box_mut(h, |mut s: Scene| {
+            Host.register_buffers(s.model, s.out)
+            1u32
+        }) {
+            .Some(v) => v,
+            .None => 0u32,
+        }
+    }
+}
+
+@export("scene_pointer_down") pub fn scene_pointer_down(h: u64, x: f32, y: f32) {
+    let _ = std.hot.try_with_box_mut(h, |mut s: Scene| { s.pointer_down(x, y) })
+}
+
+@export("scene_pointer_move") pub fn scene_pointer_move(h: u64, x: f32, y: f32) {
+    let _ = std.hot.try_with_box_mut(h, |mut s: Scene| { s.pointer_move(x, y) })
+}
+
+@export("scene_pointer_up") pub fn scene_pointer_up(h: u64, x: f32, y: f32) {
+    let _ = std.hot.try_with_box_mut(h, |mut s: Scene| { s.pointer_up(x, y) })
+}
+
+@export("scene_update") pub fn scene_update(h: u64, dt: f32) -> u32 {
+    match std.hot.try_with_box_mut(h, |mut s: Scene| { s.update(dt) }) {
+        .Some(v) => v,
+        .None => 0u32,
+    }
+}
+
+/// Runs n scene updates with a fixed dt inside Blood and returns the elapsed
+/// milliseconds measured on the host clock. Used only by the measurement script.
+@export("scene_bench") pub fn scene_bench(h: u64, n: u32, dt: f32) -> f64 {
+    provide { Host } {
+        match std.hot.try_with_box_mut(h, |mut s: Scene| {
+            let t0: f64 = Host.host_now_ms()
+            for _i in 0u32..n {
+                let _ = s.update(dt)
+            }
+            Host.host_now_ms() - t0
+        }) {
+            .Some(v) => v,
+            .None => 0.0 - 1.0,
+        }
+    }
+}
+
+@export("scene_bursts") pub fn scene_bursts(h: u64) -> u32 {
+    match std.hot.try_with_box_mut(h, |mut s: Scene| { s.bursts }) {
+        .Some(v) => v,
+        .None => 0u32,
+    }
+}
+
+@export("scene_yaw") pub fn scene_yaw(h: u64) -> f32 {
+    match std.hot.try_with_box_mut(h, |mut s: Scene| { s.yaw }) {
+        .Some(v) => v,
+        .None => 0.0,
+    }
+}

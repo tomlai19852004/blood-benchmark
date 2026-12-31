@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="300" fill="white"/>
+<text x="320.0" y="24" text-anchor="middle" font-size="16">FPS with vsync and frame-rate limit disabled (median of runs)</text>
+<rect x="111.3" y="67.4" width="100.8" height="182.6" fill="#c0392b"/>
+<text x="161.7" y="61.4" text-anchor="middle" font-size="13">148.2</text>
+<text x="161.7" y="270" text-anchor="middle" font-size="13">Blood</text>
+<rect x="294.6" y="68.7" width="100.8" height="181.3" fill="#e0b020"/>
+<text x="345.0" y="62.7" text-anchor="middle" font-size="13">147.1</text>
+<text x="345.0" y="270" text-anchor="middle" font-size="13">JavaScript</text>
+<rect x="477.9" y="146.8" width="100.8" height="103.2" fill="#3b6fb6"/>
+<text x="528.3" y="140.8" text-anchor="middle" font-size="13">83.7</text>
+<text x="528.3" y="270" text-anchor="middle" font-size="13">Python (Pyodide)</text>
+<line x1="70" y1="250" x2="620" y2="250" stroke="#333"/>
+<text x="70" y="292" font-size="12" fill="#444">frames per second</text>
+</svg>

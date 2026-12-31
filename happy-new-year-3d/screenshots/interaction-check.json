@@ -1,0 +1,122 @@
+{
+ "blood": {
+  "before": {
+   "hash": 2576914149,
+   "litPixels": 43066,
+   "goldPixels": 14442,
+   "yaw": 0.47498002648353577,
+   "particles": 3000,
+   "bursts": 0
+  },
+  "duringDrag": {
+   "hash": 2105434624,
+   "litPixels": 24406,
+   "goldPixels": 21,
+   "yaw": 2.104949951171875,
+   "particles": 3000,
+   "bursts": 0
+  },
+  "afterDrag": {
+   "hash": 194920898,
+   "litPixels": 22653,
+   "goldPixels": 28,
+   "yaw": 2.1949496269226074,
+   "particles": 3000,
+   "bursts": 0
+  },
+  "afterClick": {
+   "hash": 1982215737,
+   "litPixels": 31274,
+   "goldPixels": 21,
+   "yaw": 2.3049285411834717,
+   "particles": 3400,
+   "bursts": 1
+  },
+  "errors": [],
+  "dragChangedYaw": true,
+  "dragChangedPixels": true,
+  "dragWasNotClick": true,
+  "clickLaunchedFirework": true,
+  "clickAddedParticles": true
+ },
+ "js": {
+  "before": {
+   "hash": 1998287683,
+   "litPixels": 43094,
+   "goldPixels": 14120,
+   "yaw": 0.4799600000000002,
+   "particles": 3000,
+   "bursts": 0
+  },
+  "duringDrag": {
+   "hash": 1239838433,
+   "litPixels": 24144,
+   "goldPixels": 30,
+   "yaw": 2.11497,
+   "particles": 3000,
+   "bursts": 0
+  },
+  "afterDrag": {
+   "hash": 222887669,
+   "litPixels": 22374,
+   "goldPixels": 27,
+   "yaw": 2.209949999999998,
+   "particles": 3000,
+   "bursts": 0
+  },
+  "afterClick": {
+   "hash": 2135018962,
+   "litPixels": 31035,
+   "goldPixels": 23,
+   "yaw": 2.3149499999999956,
+   "particles": 3400,
+   "bursts": 1
+  },
+  "errors": [],
+  "dragChangedYaw": true,
+  "dragChangedPixels": true,
+  "dragWasNotClick": true,
+  "clickLaunchedFirework": true,
+  "clickAddedParticles": true
+ },
+ "python": {
+  "before": {
+   "hash": 3972970950,
+   "litPixels": 42983,
+   "goldPixels": 14442,
+   "yaw": 0.47501000000000027,
+   "particles": 3000,
+   "bursts": 0
+  },
+  "duringDrag": {
+   "hash": 578066117,
+   "litPixels": 24368,
+   "goldPixels": 21,
+   "yaw": 2.10501,
+   "particles": 3000,
+   "bursts": 0
+  },
+  "afterDrag": {
+   "hash": 3016044506,
+   "litPixels": 22693,
+   "goldPixels": 27,
+   "yaw": 2.1950099999999995,
+   "particles": 3000,
+   "bursts": 0
+  },
+  "afterClick": {
+   "hash": 3070301838,
+   "litPixels": 31308,
+   "goldPixels": 24,
+   "yaw": 2.30499,
+   "particles": 3400,
+   "bursts": 1
+  },
+  "errors": [],
+  "dragChangedYaw": true,
+  "dragChangedPixels": true,
+  "dragWasNotClick": true,
+  "clickLaunchedFirework": true,
+  "clickAddedParticles": true
+ }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="300" fill="white"/>
+<text x="320.0" y="24" text-anchor="middle" font-size="16">Download size, uncompressed (files the page loads)</text>
+<rect x="111.3" y="114.0" width="100.8" height="136.0" fill="#c0392b"/>
+<text x="161.7" y="108.0" text-anchor="middle" font-size="13">65,129</text>
+<text x="161.7" y="270" text-anchor="middle" font-size="13">Blood</text>
+<rect x="294.6" y="125.2" width="100.8" height="124.8" fill="#e0b020"/>
+<text x="345.0" y="119.2" text-anchor="middle" font-size="13">26,187</text>
+<text x="345.0" y="270" text-anchor="middle" font-size="13">JavaScript</text>
+<rect x="477.9" y="48.5" width="100.8" height="201.5" fill="#3b6fb6"/>
+<text x="528.3" y="42.5" text-anchor="middle" font-size="13">13,558,955</text>
+<text x="528.3" y="270" text-anchor="middle" font-size="13">Python (Pyodide)</text>
+<line x1="70" y1="250" x2="620" y2="250" stroke="#333"/>
+<text x="70" y="292" font-size="12" fill="#444">bytes; log scale</text>
+</svg>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy New Year 3D - JavaScript</title>
+<link rel="stylesheet" href="../shared/page.css">
+</head>
+<body>
+<main>
+<h1>Happy New Year 3D: JavaScript (served by Node.js)</h1>
+<p class="hint">Drag to rotate. Click or tap to launch a firework. <a href="../index.html">All versions</a></p>
+<div class="stage">
+<canvas id="scene" width="960" height="600"></canvas>
+<div id="overlay"></div>
+<div id="status">Loading…</div>
+</div>
+</main>
+<script src="../shared/letters.js"></script>
+<script src="../shared/renderer.js"></script>
+<script src="scene.js"></script>
+<script>
+window.NYE_BOOT = async function () {
+  const s = new window.NYE_JS_SCENE.Scene();
+  return {
+    name: "JavaScript",
+    pointerDown: (x, y) => s.pointerDown(x, y),
+    pointerMove: (x, y) => s.pointerMove(x, y),
+    pointerUp: (x, y) => s.pointerUp(x, y),
+    update: (dt) => s.update(dt),
+    model: () => s.model,
+    particles: () => s.out,
+    bench: (n, dt) => s.bench(n, dt),
+    bursts: () => s.bursts,
+    yaw: () => s.yaw,
+  };
+};
+</script>
+<script src="../shared/host.js"></script>
+</body>
+</html>

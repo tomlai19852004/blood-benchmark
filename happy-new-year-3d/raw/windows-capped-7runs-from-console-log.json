@@ -1,0 +1,219 @@
+{
+ "note": "Windows capped 7-run results, transcribed from raw/windows-capped-7runs-console-log.txt. measure.mjs printed all 7 rounds and then exited 1 because it looked for the Linux Blood CLI at /home/box/.local/blood-0.0.28/blood, so no JSON was written. Values are as printed, rounded by the script's console output. Machine details are not in the log; the Windows uncapped JSON from the same PC records AMD Ryzen 5 6600H, AMD Radeon Direct3D11, Chrome 159.0.8154.113.",
+ "source_log": "raw/windows-capped-7runs-console-log.txt",
+ "console_started_utc": "2026-12-31T07:48:54.690Z",
+ "console_ended_utc": "2026-12-31T07:53:26.258Z",
+ "exit_code": 1,
+ "rounds": [
+  {
+   "run": 1,
+   "version": "blood",
+   "first_frame_ms": 574.6,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.3,
+   "batch_update_ms": 0.0733,
+   "download_bytes": 65129
+  },
+  {
+   "run": 1,
+   "version": "js",
+   "first_frame_ms": 187.6,
+   "fps": 31.87,
+   "frame_interval_median_ms": 31.2,
+   "update_per_frame_median_ms": 0.4,
+   "batch_update_ms": 0.1442,
+   "download_bytes": 26187
+  },
+  {
+   "run": 1,
+   "version": "python",
+   "first_frame_ms": 1653.6,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 5.9,
+   "batch_update_ms": 4.4608,
+   "download_bytes": 13558955
+  },
+  {
+   "run": 2,
+   "version": "js",
+   "first_frame_ms": 63.8,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.5,
+   "batch_update_ms": 0.1367,
+   "download_bytes": 26187
+  },
+  {
+   "run": 2,
+   "version": "python",
+   "first_frame_ms": 1539.1,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 6.0,
+   "batch_update_ms": 4.5692,
+   "download_bytes": 13558955
+  },
+  {
+   "run": 2,
+   "version": "blood",
+   "first_frame_ms": 69.5,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.3,
+   "batch_update_ms": 0.0742,
+   "download_bytes": 65129
+  },
+  {
+   "run": 3,
+   "version": "python",
+   "first_frame_ms": 1547.0,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 5.8,
+   "batch_update_ms": 4.48,
+   "download_bytes": 13558955
+  },
+  {
+   "run": 3,
+   "version": "blood",
+   "first_frame_ms": 56.4,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.3,
+   "batch_update_ms": 0.0742,
+   "download_bytes": 65129
+  },
+  {
+   "run": 3,
+   "version": "js",
+   "first_frame_ms": 52.1,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.4,
+   "batch_update_ms": 0.1425,
+   "download_bytes": 26187
+  },
+  {
+   "run": 4,
+   "version": "blood",
+   "first_frame_ms": 76.3,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.3,
+   "batch_update_ms": 0.075,
+   "download_bytes": 65129
+  },
+  {
+   "run": 4,
+   "version": "js",
+   "first_frame_ms": 56.6,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.5,
+   "batch_update_ms": 0.1375,
+   "download_bytes": 26187
+  },
+  {
+   "run": 4,
+   "version": "python",
+   "first_frame_ms": 2044.8,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 6.1,
+   "batch_update_ms": 4.5175,
+   "download_bytes": 13558955
+  },
+  {
+   "run": 5,
+   "version": "js",
+   "first_frame_ms": 61.2,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.5,
+   "batch_update_ms": 0.1375,
+   "download_bytes": 26187
+  },
+  {
+   "run": 5,
+   "version": "python",
+   "first_frame_ms": 1607.4,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 5.9,
+   "batch_update_ms": 4.685,
+   "download_bytes": 13558955
+  },
+  {
+   "run": 5,
+   "version": "blood",
+   "first_frame_ms": 62.2,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.2,
+   "batch_update_ms": 0.0742,
+   "download_bytes": 65129
+  },
+  {
+   "run": 6,
+   "version": "python",
+   "first_frame_ms": 1561.6,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 6.1,
+   "batch_update_ms": 4.5933,
+   "download_bytes": 13558955
+  },
+  {
+   "run": 6,
+   "version": "blood",
+   "first_frame_ms": 68.5,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.3,
+   "batch_update_ms": 0.0742,
+   "download_bytes": 65129
+  },
+  {
+   "run": 6,
+   "version": "js",
+   "first_frame_ms": 50.0,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.5,
+   "batch_update_ms": 0.1367,
+   "download_bytes": 26187
+  },
+  {
+   "run": 7,
+   "version": "blood",
+   "first_frame_ms": 63.1,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.2,
+   "batch_update_ms": 0.0742,
+   "download_bytes": 65129
+  },
+  {
+   "run": 7,
+   "version": "js",
+   "first_frame_ms": 68.7,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 0.5,
+   "batch_update_ms": 0.1375,
+   "download_bytes": 26187
+  },
+  {
+   "run": 7,
+   "version": "python",
+   "first_frame_ms": 1536.2,
+   "fps": 32.0,
+   "frame_interval_median_ms": 31.1,
+   "update_per_frame_median_ms": 6.1,
+   "batch_update_ms": 4.6167,
+   "download_bytes": 13558955
+  }
+ ]
+}

@@ -154,3 +154,7 @@ after adding `"bench/wasm/blood"` to the workspace members. The measured modules
 - `vendor/fast_float/`: Apache-2.0 OR MIT OR BSL-1.0, see its LICENSE files.
 - `vendor/rg14.deb`: ripgrep, MIT OR Unlicense.
 - Benchmark inputs keep the terms of their sources, listed in the Data table.
+
+## 3D Happy New Year browser comparison
+
+A separate browser comparison of Blood vs JavaScript vs Python (across Linux, Windows, and macOS) lives in [`happy-new-year-3d/`](happy-new-year-3d/README.md). See the [findings](happy-new-year-3d/findings.md) and the [demo video](happy-new-year-3d/video/happy-new-year-3d.mp4).

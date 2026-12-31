@@ -1,0 +1,31 @@
+---
+pid: 1708
+cwd: "C:\\Users\\tech-\\2026-12-31-happy-new-year-3d"
+command: "cd C:\\Users\\tech-\\2026-12-31-happy-new-year-3d\n$env:CHROME = \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"\nnode scripts/measure_uncapped.mjs 5\n"
+title: "Run uncapped 3D comparison on Windows PC"
+status: succeeded
+started_at: 2026-12-31T08:08:06.945Z
+running_for_ms: 198355   
+---
+run 1 blood: first 454.5 ms, fps 1263.94, frame 0.40 ms, update/frame 0.100 ms, batch update 0.0750 ms, bytes 65129
+run 1 js: first 265.9 ms, fps 1299.10, frame 0.60 ms, update/frame 0.200 ms, batch update 0.1433 ms, bytes 26187
+run 1 python: first 1634.8 ms, fps 177.52, frame 5.70 ms, update/frame 5.500 ms, batch update 4.7925 ms, bytes 13558955
+run 2 js: first 57.1 ms, fps 1147.25, frame 0.80 ms, update/frame 0.200 ms, batch update 0.1517 ms, bytes 26187
+run 2 python: first 1825.6 ms, fps 172.21, frame 5.70 ms, update/frame 5.600 ms, batch update 4.6825 ms, bytes 13558955
+run 2 blood: first 59.1 ms, fps 1350.88, frame 0.50 ms, update/frame 0.100 ms, batch update 0.0783 ms, bytes 65129
+run 3 python: first 1638.3 ms, fps 178.62, frame 5.70 ms, update/frame 5.600 ms, batch update 4.6108 ms, bytes 13558955
+run 3 blood: first 58.4 ms, fps 1282.28, frame 0.70 ms, update/frame 0.200 ms, batch update 0.0750 ms, bytes 65129
+run 3 js: first 55.2 ms, fps 1175.47, frame 0.80 ms, update/frame 0.200 ms, batch update 0.1408 ms, bytes 26187
+run 4 blood: first 55.2 ms, fps 1316.91, frame 0.70 ms, update/frame 0.200 ms, batch update 0.0758 ms, bytes 65129
+run 4 js: first 54.9 ms, fps 1362.25, frame 0.50 ms, update/frame 0.200 ms, batch update 0.1383 ms, bytes 26187
+run 4 python: first 1579.4 ms, fps 178.67, frame 5.70 ms, update/frame 5.700 ms, batch update 4.6583 ms, bytes 13558955
+run 5 js: first 55.4 ms, fps 1369.88, frame 0.50 ms, update/frame 0.200 ms, batch update 0.1392 ms, bytes 26187
+run 5 python: first 1576.7 ms, fps 176.25, frame 5.80 ms, update/frame 5.700 ms, batch update 4.8642 ms, bytes 13558955
+run 5 blood: first 58.0 ms, fps 1287.65, frame 0.70 ms, update/frame 0.200 ms, batch update 0.0758 ms, bytes 65129
+wrote raw/measure-uncapped.json
+
+---
+exit_code: 0
+elapsed_ms: 198355
+ended_at: 2026-12-31T08:11:25.300Z
+---

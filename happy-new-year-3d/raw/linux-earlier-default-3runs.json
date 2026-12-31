@@ -1,0 +1,1157 @@
+{
+ "meta": {
+  "startedLocal": "Thu Dec 31 2026 14:55:23 GMT+0800 (Hong Kong Standard Time)",
+  "browser": "Chrome/157.0.8103.78",
+  "node": "v24.24.0",
+  "platform": "Linux 6.12.115+ x64",
+  "cpu": "Intel(R) Xeon(R) Processor",
+  "cpuCount": 8,
+  "memGB": 15.6,
+  "loadBefore": [
+   4.6,
+   4.18,
+   2.94
+  ],
+  "viewport": {
+   "width": 1100,
+   "height": 800,
+   "deviceScaleFactor": 1,
+   "mobile": false
+  },
+  "warmupMs": 2000,
+  "measureMs": 8000,
+  "runs": 3,
+  "headless": true,
+  "loadAfter": [
+   3.57,
+   4.04,
+   3.05
+  ],
+  "bloodVersion": "blood 0.0.28 (#de7e0ab5, store vintage #b6a0044a)",
+  "pyodide": "314.0.8"
+ },
+ "runs": [
+  {
+   "run": 1,
+   "order": [
+    "blood",
+    "js",
+    "python"
+   ],
+   "load": [
+    4.6,
+    4.18,
+    2.94
+   ],
+   "blood": {
+    "version": "blood",
+    "ready": true,
+    "firstFrameMs": 112.69999999552965,
+    "bootStartMs": 18.69999999552965,
+    "bootDoneMs": 40.19999999552965,
+    "gl": {
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "letterVoxels": 194,
+     "letterVertices": 6984
+    },
+    "window": {
+     "t0": 2142.89999999851,
+     "t1": 10145.19999999553,
+     "ms": 8002.29999999702
+    },
+    "summary": {
+     "frames": 481,
+     "fps_from_mean_interval": 60.00274440826815,
+     "fps_from_count": 60.00225008437817,
+     "frame_interval_median_ms": 16.699999999999818,
+     "frame_interval_p95_ms": 16.700000000000728,
+     "update_median_ms": 0.10000000149011612,
+     "update_mean_ms": 0.09417879414161873,
+     "update_p95_ms": 0.20000000298023224,
+     "draw_median_ms": 0,
+     "draw_mean_ms": 0.03991684000048469
+    },
+    "snap": {
+     "hash": 4276425308,
+     "litPixels": 48425,
+     "goldPixels": 22,
+     "yaw": 4.119882106781006,
+     "particles": 3242,
+     "bursts": 3
+    },
+    "batch": {
+     "n": 120,
+     "reps": 9,
+     "perUpdateMs": [
+      0.13333333333333333,
+      0.1191666666418314,
+      0.13166666670391958,
+      0.11583333338300388,
+      0.11416666662941376,
+      0.1283333333209157,
+      0.11583333338300388,
+      0.12166666661699613,
+      0.0741666667163372
+     ],
+     "medianMs": 0.1191666666418314
+    },
+    "errors": [],
+    "download": {
+     "files": [
+      {
+       "path": "/blood/index.html",
+       "status": 200,
+       "bytes": 742,
+       "gzipBytes": 426,
+       "encodedDataLength": 950
+      },
+      {
+       "path": "/shared/page.css",
+       "status": 200,
+       "bytes": 802,
+       "gzipBytes": 435,
+       "encodedDataLength": 1009
+      },
+      {
+       "path": "/shared/letters.js",
+       "status": 200,
+       "bytes": 3386,
+       "gzipBytes": 1250,
+       "encodedDataLength": 3600
+      },
+      {
+       "path": "/shared/renderer.js",
+       "status": 200,
+       "bytes": 7314,
+       "gzipBytes": 2473,
+       "encodedDataLength": 7529
+      },
+      {
+       "path": "/blood/blood.js",
+       "status": 200,
+       "bytes": 1947,
+       "gzipBytes": 800,
+       "encodedDataLength": 2161
+      },
+      {
+       "path": "/shared/host.js",
+       "status": 200,
+       "bytes": 6844,
+       "gzipBytes": 2453,
+       "encodedDataLength": 7059
+      },
+      {
+       "path": "/blood/scene.wasm",
+       "status": 200,
+       "bytes": 44094,
+       "gzipBytes": 16059,
+       "encodedDataLength": 44295
+      }
+     ],
+     "totalBytes": 65129,
+     "totalGzip": 23896,
+     "totalEncodedDataLength": 66603
+    }
+   },
+   "js": {
+    "version": "js",
+    "ready": true,
+    "firstFrameMs": 93.30000000447035,
+    "bootStartMs": 18.30000000447035,
+    "bootDoneMs": 21,
+    "gl": {
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "letterVoxels": 194,
+     "letterVertices": 6984
+    },
+    "window": {
+     "t0": 2125,
+     "t1": 10131.70000000298,
+     "ms": 8006.70000000298
+    },
+    "summary": {
+     "frames": 481,
+     "fps_from_mean_interval": 60.00349292682318,
+     "fps_from_count": 60.003000150007495,
+     "frame_interval_median_ms": 16.699999999999818,
+     "frame_interval_p95_ms": 16.700000000000728,
+     "update_median_ms": 0.19999999552965164,
+     "update_mean_ms": 0.18544698557709954,
+     "update_p95_ms": 0.30000000447034836,
+     "draw_median_ms": 0,
+     "draw_mean_ms": 0.0349272348745697
+    },
+    "snap": {
+     "hash": 2140618487,
+     "litPixels": 48219,
+     "goldPixels": 24,
+     "yaw": 4.1298500000000145,
+     "particles": 3247,
+     "bursts": 3
+    },
+    "batch": {
+     "n": 120,
+     "reps": 9,
+     "perUpdateMs": [
+      0.16750000001241763,
+      0.16750000001241763,
+      0.1658333333209157,
+      0.16666666666666666,
+      0.1658333333209157,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16583333338300388
+     ],
+     "medianMs": 0.16666666666666666
+    },
+    "errors": [],
+    "download": {
+     "files": [
+      {
+       "path": "/js/index.html",
+       "status": 200,
+       "bytes": 1212,
+       "gzipBytes": 620,
+       "encodedDataLength": 1420
+      },
+      {
+       "path": "/shared/page.css",
+       "status": 200,
+       "bytes": 802,
+       "gzipBytes": 435,
+       "encodedDataLength": 1009
+      },
+      {
+       "path": "/shared/letters.js",
+       "status": 200,
+       "bytes": 3386,
+       "gzipBytes": 1250,
+       "encodedDataLength": 3600
+      },
+      {
+       "path": "/shared/renderer.js",
+       "status": 200,
+       "bytes": 7314,
+       "gzipBytes": 2473,
+       "encodedDataLength": 7529
+      },
+      {
+       "path": "/js/scene.js",
+       "status": 200,
+       "bytes": 6629,
+       "gzipBytes": 2015,
+       "encodedDataLength": 6844
+      },
+      {
+       "path": "/shared/host.js",
+       "status": 200,
+       "bytes": 6844,
+       "gzipBytes": 2453,
+       "encodedDataLength": 7059
+      }
+     ],
+     "totalBytes": 26187,
+     "totalGzip": 9246,
+     "totalEncodedDataLength": 27461
+    }
+   },
+   "python": {
+    "version": "python",
+    "ready": true,
+    "firstFrameMs": 1870.6000000014901,
+    "bootStartMs": 15.200000002980232,
+    "bootDoneMs": 1785.3999999985099,
+    "gl": {
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "letterVoxels": 194,
+     "letterVertices": 6984
+    },
+    "window": {
+     "t0": 3905.2000000029802,
+     "t1": 11908.60000000149,
+     "ms": 8003.39999999851
+    },
+    "summary": {
+     "frames": 480,
+     "fps_from_mean_interval": 60.00225008437817,
+     "fps_from_count": 60.002505323813104,
+     "frame_interval_median_ms": 16.699999999999818,
+     "frame_interval_p95_ms": 16.700000000000728,
+     "update_median_ms": 5.049999997019768,
+     "update_mean_ms": 4.978124999937912,
+     "update_p95_ms": 6,
+     "draw_median_ms": 0,
+     "draw_mean_ms": 0.03958333336437742
+    },
+    "snap": {
+     "hash": 1054064121,
+     "litPixels": 48252,
+     "goldPixels": 22,
+     "yaw": 4.129910000000021,
+     "particles": 3242,
+     "bursts": 3
+    },
+    "batch": {
+     "n": 120,
+     "reps": 9,
+     "perUpdateMs": [
+      4.193333333333331,
+      4.086666666666661,
+      4.1099999999999985,
+      4.104166666666679,
+      4.016666666666661,
+      4.0066666666666695,
+      4.026666666666667,
+      4.003333333333329,
+      4.024166666666673
+     ],
+     "medianMs": 4.026666666666667
+    },
+    "errors": [],
+    "download": {
+     "files": [
+      {
+       "path": "/shared/page.css",
+       "status": 200,
+       "bytes": 802,
+       "gzipBytes": 435,
+       "encodedDataLength": 1009
+      },
+      {
+       "path": "/python/index.html",
+       "status": 200,
+       "bytes": 792,
+       "gzipBytes": 432,
+       "encodedDataLength": 1000
+      },
+      {
+       "path": "/shared/letters.js",
+       "status": 200,
+       "bytes": 3386,
+       "gzipBytes": 1250,
+       "encodedDataLength": 3600
+      },
+      {
+       "path": "/python/pyboot.js",
+       "status": 200,
+       "bytes": 2014,
+       "gzipBytes": 888,
+       "encodedDataLength": 2228
+      },
+      {
+       "path": "/shared/renderer.js",
+       "status": 200,
+       "bytes": 7314,
+       "gzipBytes": 2473,
+       "encodedDataLength": 7529
+      },
+      {
+       "path": "/shared/host.js",
+       "status": 200,
+       "bytes": 6844,
+       "gzipBytes": 2453,
+       "encodedDataLength": 7059
+      },
+      {
+       "path": "/python/pyodide/pyodide.js",
+       "status": 200,
+       "bytes": 18726,
+       "gzipBytes": 7424,
+       "encodedDataLength": 18941
+      },
+      {
+       "path": "/python/pyodide/pyodide-lock.json",
+       "status": 200,
+       "bytes": 119077,
+       "gzipBytes": 25492,
+       "encodedDataLength": 119279
+      },
+      {
+       "path": "/python/pyodide/python_stdlib.zip",
+       "status": 200,
+       "bytes": 2545550,
+       "gzipBytes": 2503691,
+       "encodedDataLength": 2545752
+      },
+      {
+       "path": "/python/pyodide/pyodide.asm.mjs",
+       "status": 200,
+       "bytes": 1250259,
+       "gzipBytes": 261215,
+       "encodedDataLength": 1250476
+      },
+      {
+       "path": "/python/pyodide/pyodide.asm.wasm",
+       "status": 200,
+       "bytes": 9597892,
+       "gzipBytes": 3593128,
+       "encodedDataLength": 9598095
+      },
+      {
+       "path": "/python/scene.py",
+       "status": 200,
+       "bytes": 6299,
+       "gzipBytes": 1870,
+       "encodedDataLength": 6509
+      }
+     ],
+     "totalBytes": 13558955,
+     "totalGzip": 6400751,
+     "totalEncodedDataLength": 13561477
+    }
+   }
+  },
+  {
+   "run": 2,
+   "order": [
+    "js",
+    "python",
+    "blood"
+   ],
+   "load": [
+    4.54,
+    4.23,
+    3.01
+   ],
+   "js": {
+    "version": "js",
+    "ready": true,
+    "firstFrameMs": 83.5,
+    "bootStartMs": 10.399999998509884,
+    "bootDoneMs": 12,
+    "gl": {
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "letterVoxels": 194,
+     "letterVertices": 6984
+    },
+    "window": {
+     "t0": 2119.5,
+     "t1": 10121.29999999702,
+     "ms": 8001.79999999702
+    },
+    "summary": {
+     "frames": 480,
+     "fps_from_mean_interval": 60.00225008437817,
+     "fps_from_count": 60.002505323813104,
+     "frame_interval_median_ms": 16.699999999999818,
+     "frame_interval_p95_ms": 16.700000000000728,
+     "update_median_ms": 0.19999999552965164,
+     "update_mean_ms": 0.1881249998851369,
+     "update_p95_ms": 0.30000000447034836,
+     "draw_median_ms": 0,
+     "draw_mean_ms": 0.03791666670391957
+    },
+    "snap": {
+     "hash": 2861642378,
+     "litPixels": 48343,
+     "goldPixels": 23,
+     "yaw": 4.124930000000019,
+     "particles": 3247,
+     "bursts": 3
+    },
+    "batch": {
+     "n": 120,
+     "reps": 9,
+     "perUpdateMs": [
+      0.16833333329608044,
+      0.16666666666666666,
+      0.1658333333209157,
+      0.16750000001241763,
+      0.1658333333209157,
+      0.1683333333581686,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16750000001241763
+     ],
+     "medianMs": 0.16666666666666666
+    },
+    "errors": [],
+    "download": {
+     "files": [
+      {
+       "path": "/js/index.html",
+       "status": 200,
+       "bytes": 1212,
+       "gzipBytes": 620,
+       "encodedDataLength": 1420
+      },
+      {
+       "path": "/shared/page.css",
+       "status": 200,
+       "bytes": 802,
+       "gzipBytes": 435,
+       "encodedDataLength": 1009
+      },
+      {
+       "path": "/shared/letters.js",
+       "status": 200,
+       "bytes": 3386,
+       "gzipBytes": 1250,
+       "encodedDataLength": 3600
+      },
+      {
+       "path": "/shared/renderer.js",
+       "status": 200,
+       "bytes": 7314,
+       "gzipBytes": 2473,
+       "encodedDataLength": 7529
+      },
+      {
+       "path": "/js/scene.js",
+       "status": 200,
+       "bytes": 6629,
+       "gzipBytes": 2015,
+       "encodedDataLength": 6844
+      },
+      {
+       "path": "/shared/host.js",
+       "status": 200,
+       "bytes": 6844,
+       "gzipBytes": 2453,
+       "encodedDataLength": 7059
+      }
+     ],
+     "totalBytes": 26187,
+     "totalGzip": 9246,
+     "totalEncodedDataLength": 27461
+    }
+   },
+   "python": {
+    "version": "python",
+    "ready": true,
+    "firstFrameMs": 1920.5,
+    "bootStartMs": 15.900000005960464,
+    "bootDoneMs": 1849.4000000059605,
+    "gl": {
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "letterVoxels": 194,
+     "letterVertices": 6984
+    },
+    "window": {
+     "t0": 3949.5,
+     "t1": 11950.90000000596,
+     "ms": 8001.4000000059605
+    },
+    "summary": {
+     "frames": 480,
+     "fps_from_mean_interval": 60.00225008437817,
+     "fps_from_count": 60.002505323813104,
+     "frame_interval_median_ms": 16.699999999999818,
+     "frame_interval_p95_ms": 16.799999999999272,
+     "update_median_ms": 5,
+     "update_mean_ms": 4.893333333482345,
+     "update_p95_ms": 5.899999998509884,
+     "draw_median_ms": 0,
+     "draw_mean_ms": 0.04187499989445011
+    },
+    "snap": {
+     "hash": 4166256202,
+     "litPixels": 48239,
+     "goldPixels": 23,
+     "yaw": 4.129880000000021,
+     "particles": 3242,
+     "bursts": 3
+    },
+    "batch": {
+     "n": 120,
+     "reps": 9,
+     "perUpdateMs": [
+      4.099166666666661,
+      4.037500000000005,
+      4.055000000000009,
+      4.045833333333333,
+      4.033333333333333,
+      4.024166666666673,
+      4.062499999999991,
+      4.071666666666666,
+      4.0358333333333425
+     ],
+     "medianMs": 4.045833333333333
+    },
+    "errors": [],
+    "download": {
+     "files": [
+      {
+       "path": "/python/index.html",
+       "status": 200,
+       "bytes": 792,
+       "gzipBytes": 432,
+       "encodedDataLength": 1000
+      },
+      {
+       "path": "/shared/page.css",
+       "status": 200,
+       "bytes": 802,
+       "gzipBytes": 435,
+       "encodedDataLength": 1009
+      },
+      {
+       "path": "/shared/letters.js",
+       "status": 200,
+       "bytes": 3386,
+       "gzipBytes": 1250,
+       "encodedDataLength": 3600
+      },
+      {
+       "path": "/python/pyboot.js",
+       "status": 200,
+       "bytes": 2014,
+       "gzipBytes": 888,
+       "encodedDataLength": 2228
+      },
+      {
+       "path": "/shared/renderer.js",
+       "status": 200,
+       "bytes": 7314,
+       "gzipBytes": 2473,
+       "encodedDataLength": 7529
+      },
+      {
+       "path": "/python/pyodide/pyodide.js",
+       "status": 200,
+       "bytes": 18726,
+       "gzipBytes": 7424,
+       "encodedDataLength": 18941
+      },
+      {
+       "path": "/shared/host.js",
+       "status": 200,
+       "bytes": 6844,
+       "gzipBytes": 2453,
+       "encodedDataLength": 7059
+      },
+      {
+       "path": "/python/pyodide/pyodide-lock.json",
+       "status": 200,
+       "bytes": 119077,
+       "gzipBytes": 25492,
+       "encodedDataLength": 119279
+      },
+      {
+       "path": "/python/pyodide/python_stdlib.zip",
+       "status": 200,
+       "bytes": 2545550,
+       "gzipBytes": 2503691,
+       "encodedDataLength": 2545752
+      },
+      {
+       "path": "/python/pyodide/pyodide.asm.mjs",
+       "status": 200,
+       "bytes": 1250259,
+       "gzipBytes": 261215,
+       "encodedDataLength": 1250476
+      },
+      {
+       "path": "/python/pyodide/pyodide.asm.wasm",
+       "status": 200,
+       "bytes": 9597892,
+       "gzipBytes": 3593128,
+       "encodedDataLength": 9598095
+      },
+      {
+       "path": "/python/scene.py",
+       "status": 200,
+       "bytes": 6299,
+       "gzipBytes": 1870,
+       "encodedDataLength": 6509
+      }
+     ],
+     "totalBytes": 13558955,
+     "totalGzip": 6400751,
+     "totalEncodedDataLength": 13561477
+    }
+   },
+   "blood": {
+    "version": "blood",
+    "ready": true,
+    "firstFrameMs": 92,
+    "bootStartMs": 16.5,
+    "bootDoneMs": 20.299999997019768,
+    "gl": {
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "letterVoxels": 194,
+     "letterVertices": 6984
+    },
+    "window": {
+     "t0": 2123.39999999851,
+     "t1": 10125.39999999851,
+     "ms": 8002
+    },
+    "summary": {
+     "frames": 480,
+     "fps_from_mean_interval": 60.00225008437817,
+     "fps_from_count": 60.002505323813104,
+     "frame_interval_median_ms": 16.699999999999818,
+     "frame_interval_p95_ms": 16.799999999999272,
+     "update_median_ms": 0.10000000149011612,
+     "update_mean_ms": 0.09250000005898376,
+     "update_p95_ms": 0.20000000298023224,
+     "draw_median_ms": 0,
+     "draw_mean_ms": 0.040416666648040216
+    },
+    "snap": {
+     "hash": 1024179273,
+     "litPixels": 48361,
+     "goldPixels": 26,
+     "yaw": 4.1248626708984375,
+     "particles": 3247,
+     "bursts": 3
+    },
+    "batch": {
+     "n": 120,
+     "reps": 9,
+     "perUpdateMs": [
+      0.07666666669150193,
+      0.07416666665424904,
+      0.07416666665424904,
+      0.075,
+      0.07416666665424904,
+      0.075,
+      0.07333333337058624,
+      0.075,
+      0.075
+     ],
+     "medianMs": 0.075
+    },
+    "errors": [],
+    "download": {
+     "files": [
+      {
+       "path": "/blood/index.html",
+       "status": 200,
+       "bytes": 742,
+       "gzipBytes": 426,
+       "encodedDataLength": 950
+      },
+      {
+       "path": "/shared/page.css",
+       "status": 200,
+       "bytes": 802,
+       "gzipBytes": 435,
+       "encodedDataLength": 1009
+      },
+      {
+       "path": "/shared/letters.js",
+       "status": 200,
+       "bytes": 3386,
+       "gzipBytes": 1250,
+       "encodedDataLength": 3600
+      },
+      {
+       "path": "/blood/blood.js",
+       "status": 200,
+       "bytes": 1947,
+       "gzipBytes": 800,
+       "encodedDataLength": 2161
+      },
+      {
+       "path": "/shared/renderer.js",
+       "status": 200,
+       "bytes": 7314,
+       "gzipBytes": 2473,
+       "encodedDataLength": 7529
+      },
+      {
+       "path": "/shared/host.js",
+       "status": 200,
+       "bytes": 6844,
+       "gzipBytes": 2453,
+       "encodedDataLength": 7059
+      },
+      {
+       "path": "/blood/scene.wasm",
+       "status": 200,
+       "bytes": 44094,
+       "gzipBytes": 16059,
+       "encodedDataLength": 44295
+      }
+     ],
+     "totalBytes": 65129,
+     "totalGzip": 23896,
+     "totalEncodedDataLength": 66603
+    }
+   }
+  },
+  {
+   "run": 3,
+   "order": [
+    "python",
+    "blood",
+    "js"
+   ],
+   "load": [
+    4.18,
+    4.2,
+    3.05
+   ],
+   "python": {
+    "version": "python",
+    "ready": true,
+    "firstFrameMs": 1945,
+    "bootStartMs": 15.199999995529652,
+    "bootDoneMs": 1836.1999999955297,
+    "gl": {
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "letterVoxels": 194,
+     "letterVertices": 6984
+    },
+    "window": {
+     "t0": 3983.7999999970198,
+     "t1": 11986.59999999404,
+     "ms": 8002.79999999702
+    },
+    "summary": {
+     "frames": 480,
+     "fps_from_mean_interval": 60.00300015000751,
+     "fps_from_count": 60.00325696175575,
+     "frame_interval_median_ms": 16.69999999999891,
+     "frame_interval_p95_ms": 16.799999999999272,
+     "update_median_ms": 5.0999999940395355,
+     "update_mean_ms": 5.001041666635623,
+     "update_p95_ms": 6.5,
+     "draw_median_ms": 0,
+     "draw_mean_ms": 0.040833333305393654
+    },
+    "snap": {
+     "hash": 2373048529,
+     "litPixels": 48367,
+     "goldPixels": 27,
+     "yaw": 4.124840000000019,
+     "particles": 3247,
+     "bursts": 3
+    },
+    "batch": {
+     "n": 120,
+     "reps": 9,
+     "perUpdateMs": [
+      4.200833333333327,
+      4.134166666666668,
+      4.146666666666669,
+      4.0841666666666665,
+      4.051666666666668,
+      4.0549999999999935,
+      4.05583333333334,
+      4.045833333333333,
+      4.060833333333329
+     ],
+     "medianMs": 4.060833333333329
+    },
+    "errors": [],
+    "download": {
+     "files": [
+      {
+       "path": "/python/index.html",
+       "status": 200,
+       "bytes": 792,
+       "gzipBytes": 432,
+       "encodedDataLength": 1000
+      },
+      {
+       "path": "/shared/page.css",
+       "status": 200,
+       "bytes": 802,
+       "gzipBytes": 435,
+       "encodedDataLength": 1009
+      },
+      {
+       "path": "/shared/letters.js",
+       "status": 200,
+       "bytes": 3386,
+       "gzipBytes": 1250,
+       "encodedDataLength": 3600
+      },
+      {
+       "path": "/shared/renderer.js",
+       "status": 200,
+       "bytes": 7314,
+       "gzipBytes": 2473,
+       "encodedDataLength": 7529
+      },
+      {
+       "path": "/shared/host.js",
+       "status": 200,
+       "bytes": 6844,
+       "gzipBytes": 2453,
+       "encodedDataLength": 7059
+      },
+      {
+       "path": "/python/pyboot.js",
+       "status": 200,
+       "bytes": 2014,
+       "gzipBytes": 888,
+       "encodedDataLength": 2228
+      },
+      {
+       "path": "/python/pyodide/pyodide.js",
+       "status": 200,
+       "bytes": 18726,
+       "gzipBytes": 7424,
+       "encodedDataLength": 18941
+      },
+      {
+       "path": "/python/pyodide/pyodide-lock.json",
+       "status": 200,
+       "bytes": 119077,
+       "gzipBytes": 25492,
+       "encodedDataLength": 119279
+      },
+      {
+       "path": "/python/pyodide/python_stdlib.zip",
+       "status": 200,
+       "bytes": 2545550,
+       "gzipBytes": 2503691,
+       "encodedDataLength": 2545752
+      },
+      {
+       "path": "/python/pyodide/pyodide.asm.mjs",
+       "status": 200,
+       "bytes": 1250259,
+       "gzipBytes": 261215,
+       "encodedDataLength": 1250476
+      },
+      {
+       "path": "/python/pyodide/pyodide.asm.wasm",
+       "status": 200,
+       "bytes": 9597892,
+       "gzipBytes": 3593128,
+       "encodedDataLength": 9598095
+      },
+      {
+       "path": "/python/scene.py",
+       "status": 200,
+       "bytes": 6299,
+       "gzipBytes": 1870,
+       "encodedDataLength": 6509
+      }
+     ],
+     "totalBytes": 13558955,
+     "totalGzip": 6400751,
+     "totalEncodedDataLength": 13561477
+    }
+   },
+   "blood": {
+    "version": "blood",
+    "ready": true,
+    "firstFrameMs": 86.80000000447035,
+    "bootStartMs": 10.600000001490116,
+    "bootDoneMs": 20.100000001490116,
+    "gl": {
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "letterVoxels": 194,
+     "letterVertices": 6984
+    },
+    "window": {
+     "t0": 2120.2000000029802,
+     "t1": 10130.40000000596,
+     "ms": 8010.20000000298
+    },
+    "summary": {
+     "frames": 481,
+     "fps_from_mean_interval": 60.002744408268164,
+     "fps_from_count": 60.00225008437817,
+     "frame_interval_median_ms": 16.699999999999818,
+     "frame_interval_p95_ms": 16.700000000000728,
+     "update_median_ms": 0.10000000149011612,
+     "update_mean_ms": 0.10291060287962336,
+     "update_p95_ms": 0.20000000298023224,
+     "draw_median_ms": 0,
+     "draw_mean_ms": 0.0378378378130542
+    },
+    "snap": {
+     "hash": 3128948394,
+     "litPixels": 48530,
+     "goldPixels": 22,
+     "yaw": 4.114842414855957,
+     "particles": 3247,
+     "bursts": 3
+    },
+    "batch": {
+     "n": 120,
+     "reps": 9,
+     "perUpdateMs": [
+      0.08000000001241764,
+      0.07583333334575097,
+      0.07416666665424904,
+      0.075,
+      0.07416666665424904,
+      0.07416666665424904,
+      0.0741666667163372,
+      0.075,
+      0.075
+     ],
+     "medianMs": 0.075
+    },
+    "errors": [],
+    "download": {
+     "files": [
+      {
+       "path": "/blood/index.html",
+       "status": 200,
+       "bytes": 742,
+       "gzipBytes": 426,
+       "encodedDataLength": 950
+      },
+      {
+       "path": "/shared/page.css",
+       "status": 200,
+       "bytes": 802,
+       "gzipBytes": 435,
+       "encodedDataLength": 1009
+      },
+      {
+       "path": "/shared/letters.js",
+       "status": 200,
+       "bytes": 3386,
+       "gzipBytes": 1250,
+       "encodedDataLength": 3600
+      },
+      {
+       "path": "/blood/blood.js",
+       "status": 200,
+       "bytes": 1947,
+       "gzipBytes": 800,
+       "encodedDataLength": 2161
+      },
+      {
+       "path": "/shared/renderer.js",
+       "status": 200,
+       "bytes": 7314,
+       "gzipBytes": 2473,
+       "encodedDataLength": 7529
+      },
+      {
+       "path": "/shared/host.js",
+       "status": 200,
+       "bytes": 6844,
+       "gzipBytes": 2453,
+       "encodedDataLength": 7059
+      },
+      {
+       "path": "/blood/scene.wasm",
+       "status": 200,
+       "bytes": 44094,
+       "gzipBytes": 16059,
+       "encodedDataLength": 44295
+      }
+     ],
+     "totalBytes": 65129,
+     "totalGzip": 23896,
+     "totalEncodedDataLength": 66603
+    }
+   },
+   "js": {
+    "version": "js",
+    "ready": true,
+    "firstFrameMs": 81.89999999850988,
+    "bootStartMs": 9.799999997019768,
+    "bootDoneMs": 11.299999997019768,
+    "gl": {
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "letterVoxels": 194,
+     "letterVertices": 6984
+    },
+    "window": {
+     "t0": 2119.10000000149,
+     "t1": 10120.60000000149,
+     "ms": 8001.5
+    },
+    "summary": {
+     "frames": 481,
+     "fps_from_mean_interval": 60.002744408268164,
+     "fps_from_count": 60.0030001500075,
+     "frame_interval_median_ms": 16.699999999999818,
+     "frame_interval_p95_ms": 16.799999999999272,
+     "update_median_ms": 0.19999999552965164,
+     "update_mean_ms": 0.184615384454291,
+     "update_p95_ms": 0.29999999701976776,
+     "draw_median_ms": 0,
+     "draw_mean_ms": 0.038045737977583045
+    },
+    "snap": {
+     "hash": 1053248038,
+     "litPixels": 48342,
+     "goldPixels": 24,
+     "yaw": 4.124840000000018,
+     "particles": 3247,
+     "bursts": 3
+    },
+    "batch": {
+     "n": 120,
+     "reps": 9,
+     "perUpdateMs": [
+      0.16750000001241763,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.18249999998758237,
+      0.2183333333581686,
+      0.16999999998758236,
+      0.16750000001241763
+     ],
+     "medianMs": 0.16750000001241763
+    },
+    "errors": [],
+    "download": {
+     "files": [
+      {
+       "path": "/shared/page.css",
+       "status": 200,
+       "bytes": 802,
+       "gzipBytes": 435,
+       "encodedDataLength": 1009
+      },
+      {
+       "path": "/js/index.html",
+       "status": 200,
+       "bytes": 1212,
+       "gzipBytes": 620,
+       "encodedDataLength": 1420
+      },
+      {
+       "path": "/shared/renderer.js",
+       "status": 200,
+       "bytes": 7314,
+       "gzipBytes": 2473,
+       "encodedDataLength": 7529
+      },
+      {
+       "path": "/js/scene.js",
+       "status": 200,
+       "bytes": 6629,
+       "gzipBytes": 2015,
+       "encodedDataLength": 6844
+      },
+      {
+       "path": "/shared/host.js",
+       "status": 200,
+       "bytes": 6844,
+       "gzipBytes": 2453,
+       "encodedDataLength": 7059
+      },
+      {
+       "path": "/shared/letters.js",
+       "status": 200,
+       "bytes": 3386,
+       "gzipBytes": 1250,
+       "encodedDataLength": 3600
+      }
+     ],
+     "totalBytes": 26187,
+     "totalGzip": 9246,
+     "totalEncodedDataLength": 27461
+    }
+   }
+  }
+ ]
+}
